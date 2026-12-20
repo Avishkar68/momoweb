@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  /* Original Colors kept strictly */
+  --color-brown: #634C00;
+  --color-lightbrown: #FFFCED;
+  --color-textlightbrown: #F4FFE2;
+  --color-greenbg: #024535;
+  --color-mainbg: #FBF9EF;
+  
+  /* Fonts */
+  --font-mono: 'IBM Plex Mono', monospace;
+  --font-inter: 'Inter', sans-serif;
+  --font-libre: 'Libre Baskerville', serif;
+  --font-cute: 'Fredoka', 'Inter', sans-serif;
+}
+
+@layer components {
+  .button-variant {
+    @apply bg-brown text-white text-[18px] px-6 py-3 rounded-md cursor-pointer transition-all duration-200 hover:opacity-90 active:scale-95 shadow-sm;
+  }
+}
+
+/* Cute Floating Animations */
+@keyframes float-subtle {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-8px) rotate(3deg);
+  }
+}
+
+@keyframes wiggle-cute {
+  0%, 100% {
+    transform: rotate(-3deg);
+  }
+  50% {
+    transform: rotate(3deg);
+  }
+}
+
+@keyframes pulse-soft {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.05);
+    opacity: 0.92;
+  }
+}
+
+.animate-float-subtle {
+  animation: float-subtle 4s ease-in-out infinite;
+}
+
+.animate-wiggle-cute {
+  animation: wiggle-cute 2.5s ease-in-out infinite;
+}
+
+.animate-pulse-soft {
+  animation: pulse-soft 3s ease-in-out infinite;
+}
+
+/* Hide scrollbar for horizontal swipe tabs on mobile */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
