@@ -38,7 +38,7 @@ const Navbar = () => {
                                     🥟 Steamy & Hot
                                 </span>
                             </div>
-                            <span className='text-[11px] text-brown/70 tracking-widest font-mono uppercase'>Himalayan Momo House</span>
+                            <span className='text-[11px] text-brown/70 tracking-widest font-mono uppercase'>Mumbai Momo House</span>
                         </div>
                     </div>
                     
@@ -91,7 +91,7 @@ const Navbar = () => {
                     <div className='md:hidden fixed top-[80px] left-0 w-full bg-white shadow-xl py-8 z-50 h-[calc(100vh-80px)] px-6 flex flex-col items-center gap-6 overflow-y-auto'>
                         <div className='my-2 flex items-center gap-2'>
                             <CuteDumpling size={48} expression="eating" />
-                            <JuicyBadge text="FRESH STEAMED" subtext="EVERY 15 MINS" />
+                            <JuicyBadge text="FRESH STEAMED" subtext="MADE ALL DAY" />
                         </div>
                         <Link to="/" className='text-brown text-[20px] font-medium hover:text-[#024535] cursor-pointer' onClick={closeMenu}>
                             Home

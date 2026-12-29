@@ -28,18 +28,18 @@ const Contact = () => {
       <div className='w-full text-center max-w-[750px] mx-auto'>
         <div className='inline-flex items-center gap-2 bg-[#ECD8A0] px-4 py-1.5 rounded-full text-brown mb-4 shadow-sm'>
           <CuteDumpling size={24} expression="happy" />
-          <span className='text-[13px] md:text-[15px] font-bold tracking-wider uppercase'>CONNECT WITH OUR TEAM</span>
+          <span className='text-[13px] md:text-[15px] font-bold tracking-wider uppercase'>GET IN TOUCH</span>
         </div>
 
         <h1 className='text-[40px] md:text-[76px] leading-[48px] md:leading-[84px] font-[500] text-brown mb-4'>
-          Contact, connect,<br />
-          <span className='font-libre font-medium italic text-[#024535]'>and feast! 🥟</span>
+          Visit us, call us,<br />
+          <span className='font-libre font-medium italic text-[#024535]'>and eat hot! 🥟</span>
         </h1>
 
         <div className='w-28 h-1 bg-[#ECD8A0] mx-auto mb-6 rounded-full'></div>
 
         <p className='text-[18px] md:text-[22px] leading-[28px] md:leading-[34px] text-brown/90 max-w-[680px] mx-auto'>
-          Got questions about our ingredients, want to book a large celebration, or crave catering details? We're here for you!
+          Have a question, want to order for a party, or need directions to our shop? We're happy to help!
         </p>
       </div>
 
@@ -51,9 +51,9 @@ const Contact = () => {
             <FaEnvelope className='text-brown text-2xl' />
           </div>
           <h3 className='text-[22px] font-bold text-brown mb-2'>Email us</h3>
-          <p className='text-xs text-brown/70 mb-2'>Questions & Catering quotes</p>
-          <a href='mailto:hello@momomagic.com.au' className='text-[18px] font-semibold text-[#004233] hover:underline'>
-            hello@momomagic.com.au
+          <p className='text-xs text-brown/70 mb-2'>Questions & Catering orders</p>
+          <a href='mailto:hello@momomagic.in' className='text-[18px] font-semibold text-[#004233] hover:underline'>
+            hello@momomagic.in
           </a>
         </div>
 
@@ -63,9 +63,9 @@ const Contact = () => {
             <FaPhone className='text-brown text-2xl' />
           </div>
           <h3 className='text-[22px] font-bold text-brown mb-2'>Call us</h3>
-          <p className='text-xs text-brown/70 mb-2'>Hot pickup & reservations</p>
-          <a href='tel:+61398765432' className='text-[18px] font-semibold text-[#004233] hover:underline'>
-            +61 3 9876 5432
+          <p className='text-xs text-brown/70 mb-2'>Quick takeaway & table booking</p>
+          <a href='tel:+919820012345' className='text-[18px] font-semibold text-[#004233] hover:underline'>
+            +91 98200 12345
           </a>
         </div>
 
@@ -75,10 +75,10 @@ const Contact = () => {
             <FaMapMarkerAlt className='text-brown text-2xl' />
           </div>
           <h3 className='text-[22px] font-bold text-brown mb-2'>Find our shop</h3>
-          <p className='text-xs text-brown/70 mb-2'>Open 7 Days • 11:30 AM – 10:30 PM</p>
+          <p className='text-xs text-brown/70 mb-2'>Open Daily • 11:30 AM – 10:30 PM</p>
           <p className='text-[16px] font-semibold text-brown'>
-            42 Dumpling Lane, CBD<br />
-            Melbourne, VIC 3000
+            Shop 12, Hill Road, Bandra West<br />
+            Mumbai 400050
           </p>
         </div>
       </div>
@@ -93,7 +93,7 @@ const Contact = () => {
             Send us a message
           </h2>
           <p className='text-sm text-brown/80 mt-1'>
-            We typically respond within 2 to 4 business hours with steaming hot solutions!
+            We usually reply within 2 to 4 hours!
           </p>
         </div>
         
@@ -119,7 +119,7 @@ const Contact = () => {
                   value={formData.firstName}
                   onChange={(e) => setFormData({...formData, firstName: e.target.value})}
                   className='w-full px-4 py-3 border border-[#E0D8C0] rounded-xl focus:outline-none focus:ring-2 focus:ring-[#004233] bg-white text-brown'
-                  placeholder='e.g. Maya'
+                  placeholder='e.g. Rohan'
                 />
               </div>
               
@@ -134,7 +134,7 @@ const Contact = () => {
                   value={formData.lastName}
                   onChange={(e) => setFormData({...formData, lastName: e.target.value})}
                   className='w-full px-4 py-3 border border-[#E0D8C0] rounded-xl focus:outline-none focus:ring-2 focus:ring-[#004233] bg-white text-brown'
-                  placeholder='e.g. Shrestha'
+                  placeholder='e.g. Patil'
                 />
               </div>
             </div>
@@ -151,7 +151,7 @@ const Contact = () => {
                   value={formData.email}
                   onChange={(e) => setFormData({...formData, email: e.target.value})}
                   className='w-full px-4 py-3 border border-[#E0D8C0] rounded-xl focus:outline-none focus:ring-2 focus:ring-[#004233] bg-white text-brown'
-                  placeholder='maya@example.com'
+                  placeholder='rohan@example.com'
                 />
               </div>
 
@@ -165,11 +165,11 @@ const Contact = () => {
                   onChange={(e) => setFormData({...formData, topic: e.target.value})}
                   className='w-full px-4 py-3 border border-[#E0D8C0] rounded-xl focus:outline-none focus:ring-2 focus:ring-[#004233] bg-white text-brown'
                 >
-                  <option value='general'>General Questions</option>
-                  <option value='catering'>Party Catering & Live Station</option>
-                  <option value='table'>Table Reservation</option>
-                  <option value='dietary'>Dietary / Allergen Questions</option>
-                  <option value='feedback'>Love & Feedback ❤️</option>
+                  <option value='general'>General Question</option>
+                  <option value='catering'>Party Catering & Live Stall</option>
+                  <option value='table'>Table Booking</option>
+                  <option value='dietary'>Veg / Jain / Allergy Info</option>
+                  <option value='feedback'>Feedback ❤️</option>
                 </select>
               </div>
             </div>
@@ -185,7 +185,7 @@ const Contact = () => {
                 value={formData.message}
                 onChange={(e) => setFormData({...formData, message: e.target.value})}
                 className='w-full px-4 py-3 border border-[#E0D8C0] rounded-xl focus:outline-none focus:ring-2 focus:ring-[#004233] bg-white text-brown'
-                placeholder='Tell us your requirements, event date, guest count, or any special cravings...'
+                placeholder='Write your message, event date, area in Mumbai, or number of guests...'
               ></textarea>
             </div>
             
@@ -207,17 +207,17 @@ const Contact = () => {
       <div className='w-full max-w-[850px] bg-[#004233] text-[#F4FFE3] p-8 md:p-12 rounded-3xl text-center border-2 border-[#ECD8A0] shadow-xl'>
         <div className='flex items-center justify-center gap-2 mb-3'>
           <CuteChili size={36} />
-          <span className='text-xs font-bold text-[#ECD8A0] uppercase tracking-wider'>HOT & STEAMY PICKUP</span>
+          <span className='text-xs font-bold text-[#ECD8A0] uppercase tracking-wider'>HOT & QUICK PICKUP</span>
         </div>
         <h2 className='text-[30px] md:text-[38px] font-[500] mb-3 text-white'>
-          Craving momos right now?
+          Want hot momos right now?
         </h2>
         <p className='text-sm md:text-base mb-6 max-w-[580px] mx-auto text-[#F4FFE3]/90'>
-          Walk into our Melbourne CBD shop or call ahead for 15-minute express pickup in hot bamboo insulated boxes!
+          Drop by our Bandra West shop or call ahead to pick up your hot parcel in 15 minutes!
         </p>
-        <a href='tel:+61398765432'>
+        <a href='tel:+919820012345'>
           <button className='button-variant bg-[#ECD8A0] text-brown hover:bg-[#F4E6B0] px-8 py-3 text-[18px] font-bold shadow-md'>
-            Call for Takeaway: +61 3 9876 5432
+            Call for Takeaway: +91 98200 12345
           </button>
         </a>
       </div>

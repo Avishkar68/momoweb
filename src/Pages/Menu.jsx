@@ -17,20 +17,20 @@ const Menu = () => {
       spice: 'Mild 🌿',
       type: 'veg',
       image: 'https://images.unsplash.com/photo-1541696432-82c6da8ce7bf?auto=format&fit=crop&w=600&q=80',
-      description: 'Hand-pleated dumplings stuffed with finely minced cabbage, carrots, spring onions, paneer, and Himalayan aromatics.',
-      dip: 'Firecracker Red Chili & Sesame Achar'
+      description: 'Soft hand-folded momos filled with fresh cabbage, carrot, spring onions, paneer, and tasty spices.',
+      dip: 'Spicy Red Chutney & Tomato Dip'
     },
     {
       id: 's2',
-      name: 'Juicy Chicken Broth Momos',
+      name: 'Juicy Chicken Momos',
       price: '₹55',
       pieces: '8 pcs',
       category: 'steamed',
       spice: 'Medium 🌶️',
       type: 'non-veg',
       image: 'https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?auto=format&fit=crop&w=600&q=80',
-      description: 'Farm-fresh tender minced chicken infused with roasted garlic, ginger, and our secret Himalayan mountain broth that bursts with every bite.',
-      dip: 'Signature Himalayan Spicy Tomato Dip'
+      description: 'Fresh minced chicken mixed with ginger, garlic, onions, and tasty broth. Soft and juicy in every bite.',
+      dip: 'Spicy Tomato Chutney'
     },
     {
       id: 's3',
@@ -41,20 +41,20 @@ const Menu = () => {
       spice: 'Medium 🌶️',
       type: 'veg',
       image: 'https://images.unsplash.com/photo-1541696432-82c6da8ce7bf?auto=format&fit=crop&w=600&q=80',
-      description: 'Crumpled artisanal cottage cheese marinated in roasted gram flour, crushed coriander seeds, and fenugreek leaves.',
-      dip: 'Cooling Mint & Garlic Yogurt Dip'
+      description: 'Soft paneer mixed with tasty tikka masala, coriander, and mild herbs.',
+      dip: 'Cool Mint & Garlic Dahi Dip'
     },
     {
       id: 's4',
-      name: 'Wild Mushroom & Truffle Momos',
+      name: 'Cheese & Mushroom Momos',
       price: '₹65',
       pieces: '8 pcs',
       category: 'steamed',
       spice: 'Mild 🌿',
       type: 'veg',
       image: 'https://images.unsplash.com/photo-1496116218417-1a781b1c416c?auto=format&fit=crop&w=600&q=80',
-      description: 'Finely diced shiitake and button mushrooms slow-sautéed with black pepper, roasted shallots, and a delicate white truffle oil drizzle.',
-      dip: 'Sweet Garlic Soy Sesame Dip'
+      description: 'Chopped fresh mushrooms cooked with black pepper, onions, and light garlic butter.',
+      dip: 'Sweet Garlic Soy Dip'
     }
   ];
 
@@ -68,43 +68,43 @@ const Menu = () => {
       spice: 'Medium 🌶️',
       type: 'choice',
       image: 'https://images.unsplash.com/photo-1496116218417-1a781b1c416c?auto=format&fit=crop&w=600&q=80',
-      description: 'Half-steamed then pan-seared to golden crackling perfection on a flat griddle with sesame oil. Super juicy top, crunchy bottom!',
-      dip: 'Spicy Schezwan Garlic Sauce'
+      description: 'Half-steamed and half pan-fried till golden crispy on the bottom and soft on top.',
+      dip: 'Spicy Schezwan Garlic Dip'
     },
     {
       id: 'f2',
-      name: 'Super Crunchy Kurkure Momos',
+      name: 'Crunchy Kurkure Momos',
       price: '₹60',
       pieces: '6 pcs',
       category: 'crispy',
-      spice: 'Fiery 🌶️🔥',
+      spice: 'Spicy 🌶️🔥',
       type: 'choice',
       image: 'https://images.unsplash.com/photo-1582878826629-29b7ad1cdc43?auto=format&fit=crop&w=600&q=80',
-      description: 'Double-crusted with spiced cornflake crumb, flash-fried until shatteringly crispy, and dusted with smoky peri-peri seasoning.',
-      dip: 'Tandoori Smoked Mayo & Mint Chutney'
+      description: 'Coated in crunchy crumbs, fried golden brown, and topped with tasty peri-peri masala.',
+      dip: 'Tandoori Mayo & Mint Chutney'
     },
     {
       id: 'f3',
-      name: 'Golden Fried Classic Wontons',
+      name: 'Classic Fried Momos',
       price: '₹50',
       pieces: '8 pcs',
       category: 'crispy',
       spice: 'Mild 🌿',
       type: 'choice',
       image: 'https://images.unsplash.com/photo-1582878826629-29b7ad1cdc43?auto=format&fit=crop&w=600&q=80',
-      description: 'Golden deep-fried momos with a bubbly golden wrapper that crunches effortlessly into savory spiced stuffing.',
-      dip: 'Sweet Sweet Chili Plum Dip'
+      description: 'Golden deep-fried momos with a crisp outer layer and juicy spiced filling inside.',
+      dip: 'Sweet Chili Dip'
     },
     {
       id: 'f4',
-      name: 'Cheesy Corn Crispy Puffs',
+      name: 'Cheese Corn Fried Momos',
       price: '₹55',
       pieces: '6 pcs',
       category: 'crispy',
       spice: 'Mild 🧀',
       type: 'veg',
       image: 'https://images.unsplash.com/photo-1541696432-82c6da8ce7bf?auto=format&fit=crop&w=600&q=80',
-      description: 'Stuffed with mozzarella cheese, sweet golden corn, and crushed oregano, fried until molten and gooey.',
+      description: 'Filled with melted cheese, sweet corn, and oregano, fried till crispy and hot.',
       dip: 'Spicy Herb Mayo'
     }
   ];
@@ -112,66 +112,66 @@ const Menu = () => {
   const gravySpecialItems = [
     {
       id: 'g1',
-      name: 'Fiery Kathmandu Jhol Momos',
+      name: 'Spicy Jhol Momos',
       price: '₹65',
       pieces: '8 pcs',
       category: 'gravy',
-      spice: 'Fiery Hot 🔥🔥',
+      spice: 'Very Spicy 🔥🔥',
       type: 'choice',
       image: 'https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=600&q=80',
-      description: 'Steaming momos served submerged in a bowl of warm, nutty, tart broth prepared with roasted soybeans, sesame, fresh tomatoes, and Timur.',
-      dip: 'Submerged in Rich Jhol Soup'
+      description: 'Hot steamed momos served in a warm, tangy, spicy tomato and sesame soup. Best on rainy days!',
+      dip: 'Served in Warm Jhol Soup'
     },
     {
       id: 'g2',
-      name: 'Royal Afghani Creamy Momos',
+      name: 'Creamy Malai Momos',
       price: '₹65',
       pieces: '8 pcs',
       category: 'gravy',
-      spice: 'Rich & Mild 🧀',
+      spice: 'Mild & Creamy 🧀',
       type: 'choice',
       image: 'https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=600&q=80',
-      description: 'Pan-tossed momos smothered in rich cashew-cream sauce, crushed peppercorns, melted garlic butter, and roasted aromatic herbs.',
-      dip: 'Pickled Onion Rings & Green Herb Dip'
+      description: 'Soft momos mixed in rich creamy gravy with butter, black pepper, and fresh herbs.',
+      dip: 'Onions & Mint Chutney'
     },
     {
       id: 'g3',
-      name: 'Wok-Tossed Schezwan Chili Momos',
+      name: 'Schezwan Chili Momos',
       price: '₹60',
       pieces: '8 pcs',
       category: 'gravy',
-      spice: 'Extra Hot 🔥🔥🔥',
+      spice: 'Extra Spicy 🔥🔥🔥',
       type: 'choice',
       image: 'https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=600&q=80',
-      description: 'Crispy dumplings wok-tossed with dark soy, burnt garlic, fiery dried red chilies, bell peppers, and scallions in a sizzling gravy glaze.',
-      dip: 'Glazed directly in Schezwan Sauce'
+      description: 'Crispy momos tossed in spicy Schezwan gravy with red chilies, capsicum, onions, and garlic.',
+      dip: 'Tossed in Schezwan Sauce'
     },
     {
       id: 'g4',
-      name: 'Smoky Tandoori Char-Grilled Momos',
+      name: 'Tandoori Masala Momos',
       price: '₹65',
       pieces: '8 pcs',
       category: 'gravy',
       spice: 'Spicy 🔥',
       type: 'choice',
       image: 'https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=600&q=80',
-      description: 'Marinated in Kashmiri red chili yogurt, char-grilled with smoke, and tossed with lemon wedges and chaat masala.',
-      dip: 'Mint Chutney & Butter Dip'
+      description: 'Coated in spicy red masala dahi, cooked smoky, and topped with lemon juice and chaat masala.',
+      dip: 'Mint Chutney & Butter'
     }
   ];
 
   const dessertItems = [
     {
       id: 'd1',
-      name: 'Molten Belgian Choco-Lava Momos',
+      name: 'Chocolate Lava Momos',
       price: '₹45',
       pieces: '4 pcs',
       category: 'sweet',
       spice: 'Sweet 🍫',
       type: 'dessert',
       image: 'https://images.unsplash.com/photo-1541696432-82c6da8ce7bf?auto=format&fit=crop&w=600&q=80',
-      description: 'Steamed dumplings bursting with molten warm dark Belgian chocolate, dusted with icing sugar and crushed roasted hazelnuts.',
-      dip: 'Warm Chocolate Fudge Dip'
+      description: 'Warm steamed momos filled with melted dark chocolate and dusted with sweet sugar.',
+      dip: 'Warm Chocolate Sauce'
     }
   ];
 
@@ -183,7 +183,7 @@ const Menu = () => {
         <div className='flex items-center justify-center gap-2 mb-3'>
           <CuteDumpling size={36} expression="happy" />
           <span className='text-[12px] sm:text-[14px] md:text-[15px] font-bold bg-[#ECD8A0] px-3.5 py-1 rounded-full text-brown uppercase tracking-wider'>
-            HANDCRAFTED STEAMED & CRISPY
+            FRESH STEAMED & CRISPY
           </span>
         </div>
 
@@ -192,7 +192,7 @@ const Menu = () => {
         </h1>
 
         <p className='text-[15px] sm:text-[17px] md:text-[19px] text-brown/90 leading-relaxed max-w-[580px] mx-auto mb-5 sm:mb-6'>
-          Every single momo is rolled fresh daily, packed with farm-picked ingredients, and served with our three signature house chutneys.
+          Made fresh every day with quality ingredients and served hot with our three homemade chutneys.
         </p>
 
         <div className='w-24 sm:w-28 h-1 bg-[#ECD8A0] mx-auto rounded-full'></div>
@@ -209,7 +209,7 @@ const Menu = () => {
                 : 'text-brown hover:bg-[#ECD8A0]/40'
             }`}
           >
-            All Delights (13)
+            All Items (13)
           </button>
           <button
             onClick={() => setActiveTab('steamed')}
@@ -239,7 +239,7 @@ const Menu = () => {
                 : 'text-brown hover:bg-[#ECD8A0]/40'
             }`}
           >
-            <span>🔥 Jhol & Sizzler Gravy</span>
+            <span>🔥 Jhol & Gravy</span>
           </button>
           <button
             onClick={() => setActiveTab('chutneys')}
@@ -260,10 +260,10 @@ const Menu = () => {
           <div className='flex items-center justify-between mb-6 md:mb-8 pb-3 border-b-2 border-[#ECD8A0] gap-2'>
             <h2 className='text-[18px] sm:text-[26px] md:text-[38px] leading-snug font-[500] text-brown flex items-center gap-2 sm:gap-3 min-w-0'>
               <BambooSteamer size={30} className="shrink-0" />
-              <span className='break-words leading-tight'>Classic Bamboo Steamed Momos</span>
+              <span className='break-words leading-tight'>Classic Steamed Momos</span>
             </h2>
             <span className='hidden sm:inline-block text-xs font-bold text-[#024535] bg-[#E8F5E9] px-3 py-1 rounded-full shrink-0 ml-2'>
-              Piping Hot • 8 Pcs
+              Hot • 8 Pcs
             </span>
           </div>
 
@@ -308,10 +308,10 @@ const Menu = () => {
           <div className='flex items-center justify-between mb-6 md:mb-8 pb-3 border-b-2 border-[#ECD8A0] gap-2'>
             <h2 className='text-[18px] sm:text-[26px] md:text-[38px] leading-snug font-[500] text-brown flex items-center gap-2 sm:gap-3 min-w-0'>
               <CuteDumpling size={30} expression="wink" className="shrink-0" />
-              <span className='break-words leading-tight'>Crispy Bottom Kothey & Kurkure</span>
+              <span className='break-words leading-tight'>Crispy Kothey & Kurkure</span>
             </h2>
             <span className='hidden sm:inline-block text-xs font-bold text-[#E65100] bg-[#FFF3E0] px-3 py-1 rounded-full shrink-0 ml-2'>
-              Golden Crunch
+              Crispy Fav
             </span>
           </div>
 
@@ -356,10 +356,10 @@ const Menu = () => {
           <div className='flex items-center justify-between mb-6 md:mb-8 pb-3 border-b-2 border-[#ECD8A0] gap-2'>
             <h2 className='text-[18px] sm:text-[26px] md:text-[38px] leading-snug font-[500] text-brown flex items-center gap-2 sm:gap-3 min-w-0'>
               <CuteChili size={30} className="shrink-0" />
-              <span className='break-words leading-tight'>Fiery Jhol & Royal Sizzlers</span>
+              <span className='break-words leading-tight'>Jhol & Gravy Momos</span>
             </h2>
             <span className='hidden sm:inline-block text-xs font-bold text-[#D32F2F] bg-[#FFEBEE] px-3 py-1 rounded-full shrink-0 ml-2'>
-              Signature Specialty
+              Shop Special
             </span>
           </div>
 
@@ -407,8 +407,8 @@ const Menu = () => {
               <div className='flex items-center gap-3 mb-5'>
                 <ChutneyDip size={38} className="flex-shrink-0" />
                 <div>
-                  <h3 className='text-xl sm:text-2xl font-bold text-brown'>House Chutney Bar</h3>
-                  <p className='text-xs text-brown/80'>Crafted fresh every morning in stone mortars</p>
+                  <h3 className='text-xl sm:text-2xl font-bold text-brown'>Fresh Chutneys</h3>
+                  <p className='text-xs text-brown/80'>Made fresh every morning in our kitchen</p>
                 </div>
               </div>
 
@@ -432,8 +432,8 @@ const Menu = () => {
                   🧋
                 </div>
                 <div>
-                  <h3 className='text-xl sm:text-2xl font-bold text-brown'>Himalayan Coolers</h3>
-                  <p className='text-xs text-brown/80'>Refreshing sips to balance the spice!</p>
+                  <h3 className='text-xl sm:text-2xl font-bold text-brown'>Cool Drinks</h3>
+                  <p className='text-xs text-brown/80'>Best to cool down the spice!</p>
                 </div>
               </div>
 
@@ -461,13 +461,13 @@ const Menu = () => {
               <CuteDumpling size={46} expression="eating" className="flex-shrink-0" />
               <div>
                 <span className='text-[10px] sm:text-xs font-bold text-[#D32F2F] uppercase tracking-wider bg-white/80 px-2 py-0.5 rounded-full'>
-                  SWEET INDULGENCE
+                  SWEET TREAT
                 </span>
                 <h3 className='text-xl sm:text-2xl md:text-3xl font-bold text-brown mt-1'>
-                  Molten Belgian Choco-Lava Momos
+                  Chocolate Lava Momos
                 </h3>
                 <p className='text-xs sm:text-sm text-brown/80 mt-1 max-w-[500px]'>
-                  Steamed dumplings bursting with molten warm dark Belgian chocolate, dusted with icing sugar. Pure magic!
+                  Warm steamed momos filled with melted dark chocolate and dusted with sweet sugar. So good!
                 </p>
               </div>
             </div>
@@ -476,7 +476,7 @@ const Menu = () => {
                 ₹45 <span className='text-xs text-brown/70 font-normal'>/ 4 pcs</span>
               </span>
               <button className='button-variant bg-[#024535] text-[#ECD8A0] text-sm py-2 px-5'>
-                Add to Feast 🍫
+                Try Now 🍫
               </button>
             </div>
           </div>
@@ -488,10 +488,10 @@ const Menu = () => {
         <div className='relative z-10'>
           <CuteDumpling size={50} expression="happy" className="mx-auto mb-3" />
           <h2 className='text-[26px] sm:text-[34px] md:text-[42px] leading-tight font-[500] mb-3 text-[#ECD8A0]'>
-            Hosting a Party or Gathering?
+            Planning a Party or Function?
           </h2>
           <p className='text-[14px] sm:text-[16px] md:text-[19px] mb-6 sm:mb-8 max-w-[680px] mx-auto text-[#F4FFE3]/90 leading-relaxed'>
-            We deliver steaming hot bamboo boxes and crispy party platters directly to your event with all 3 dipping sauces included!
+            We bring hot steamed and crispy momo party plates with all 3 chutneys anywhere in Mumbai, Thane, and Navi Mumbai!
           </p>
           <div className='flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4'>
             <Link to="/catering" className="w-full sm:w-auto">

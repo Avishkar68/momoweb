@@ -10,21 +10,21 @@ const About = () => {
         <div className='w-full lg:w-[580px] text-center lg:text-left'>
           <div className='inline-flex items-center gap-2 bg-[#ECD8A0] px-4 py-1.5 rounded-full text-brown mb-4 shadow-sm'>
             <CuteDumpling size={24} expression="happy" />
-            <span className='text-[13px] md:text-[15px] font-bold tracking-wider uppercase'>OUR HIMALAYAN STORY</span>
+            <span className='text-[13px] md:text-[15px] font-bold tracking-wider uppercase'>OUR STORY</span>
           </div>
 
           <h1 className='text-[40px] md:text-[76px] leading-[48px] md:leading-[84px] font-[500] text-brown mb-6'>
             More than just<br />
-            <span className='font-libre font-medium italic text-[#024535]'>a dumpling shop</span>
+            <span className='font-libre font-medium italic text-[#024535]'>a momo shop</span>
           </h1>
 
           <p className='text-[16px] md:text-[20px] leading-[26px] md:leading-[32px] text-brown/90 mb-6 max-w-[520px] mx-auto lg:mx-0'>
-            Founded in 2018, Momo Magic started with a single bamboo steamer and our grandmother’s secret spice blend in Melbourne. Today, we're a beloved local haven celebrated for steamy authenticity, fiery chutneys, and heartwarming hospitality.
+            Started in 2018 with a single steamer cart and a family recipe near Dadar, Momo Magic is now a favorite hangout in Bandra West for soft, hot momos and spicy chutney.
           </p>
 
           <div className='flex items-center justify-center lg:justify-start gap-4'>
-            <JuicyBadge text="100% ARTISANAL" subtext="PLEATED DAILY" />
-            <JuicyBadge text="HERITAGE SPICES" subtext="ZERO MSG" />
+            <JuicyBadge text="FRESH DAILY" subtext="MADE BY HAND" />
+            <JuicyBadge text="REAL SPICES" subtext="NO MSG" />
           </div>
         </div>
 
@@ -34,7 +34,7 @@ const About = () => {
             <img 
               src="https://images.unsplash.com/photo-1541696432-82c6da8ce7bf?auto=format&fit=crop&w=1000&q=80" 
               className='w-full h-full object-cover' 
-              alt="Artisanal momo dumplings being hand folded" 
+              alt="Fresh momos being folded by hand" 
             />
           </div>
           {/* Floating Sticker */}
@@ -42,7 +42,7 @@ const About = () => {
             <BambooSteamer size={52} />
             <div>
               <p className='text-xs font-bold text-brown'>Bamboo Steamed</p>
-              <p className='text-[10px] text-brown/70'>Natural Wood Infusion</p>
+              <p className='text-[10px] text-brown/70'>Soft, Hot & Fresh</p>
             </div>
           </div>
         </div>
@@ -53,42 +53,42 @@ const About = () => {
         <div className='container mx-auto flex flex-col lg:flex-row items-center justify-between gap-10'>
           <div className='w-full lg:w-[540px] text-center lg:text-left'>
             <span className='text-[13px] md:text-[15px] font-bold bg-[#ECD8A0] px-4 py-1.5 rounded-full text-brown mb-4 inline-block'>
-              OUR CULINARY PHILOSOPHY
+              WHAT WE BELIEVE
             </span>
 
             <h2 className='text-[32px] md:text-[52px] leading-[40px] md:leading-[60px] font-[500] text-[#F4FFE3] mb-4'>
-              Dumplings with<br />
-              <span className='font-libre font-medium italic text-[30px] md:text-[50px] text-[#ECD8A0]'>heart & conscience</span>
+              Good food made<br />
+              <span className='font-libre font-medium italic text-[30px] md:text-[50px] text-[#ECD8A0]'>with love & care</span>
             </h2>
 
             <p className='text-[16px] md:text-[19px] leading-[26px] md:leading-[32px] text-[#F4FFE3]/90 mb-6'>
-              We believe great food starts with respect: respect for ancestral recipes, respect for the farmers who grow our ingredients, and respect for every guest who sits at our tables.
+              We keep things honest and simple: fresh veggies and chicken, clean kitchen habits, and a warm smile for every customer who walks in.
             </p>
           </div>
 
           <div className='w-full lg:w-[520px] grid grid-cols-1 sm:grid-cols-2 gap-4'>
             <div className='bg-[#174a37] p-5 rounded-2xl border border-[#ECD8A0]/20'>
               <div className='text-3xl mb-2'>🥟</div>
-              <h3 className='font-bold mb-1 text-[#ECD8A0]'>Artisan 24-Pleat Fold</h3>
+              <h3 className='font-bold mb-1 text-[#ECD8A0]'>Folded by Hand</h3>
               <p className='text-xs text-[#F4FFE3]/80 leading-relaxed'>
-                Every dumpling is sealed with exactly 24 delicate pleats to lock in savory juices without tearing.
+                Every momo is folded carefully by hand so it stays juicy and soft when steamed.
               </p>
             </div>
 
             <div className='bg-[#174a37] p-5 rounded-2xl border border-[#ECD8A0]/20'>
               <div className='text-3xl mb-2'>🌿</div>
-              <h3 className='font-bold mb-1 text-[#ECD8A0]'>100% Clean Ingredients</h3>
+              <h3 className='font-bold mb-1 text-[#ECD8A0]'>Clean, Fresh Food</h3>
               <p className='text-xs text-[#F4FFE3]/80 leading-relaxed'>
-                Free-range poultry, crisp farm veggies, cold-pressed sesame oil, and no artificial colorings or preservatives.
+                Fresh veggies, quality chicken, and no artificial colors or preservatives.
               </p>
             </div>
 
             <div className='bg-[#174a37] p-5 rounded-2xl border border-[#ECD8A0]/20 sm:col-span-2'>
               <h3 className='font-bold mb-1 text-[#ECD8A0] flex items-center gap-2'>
-                <span>🎋 Sustainability & Bamboo Steam</span>
+                <span>🎋 Eco-Friendly Packing</span>
               </h3>
               <p className='text-xs text-[#F4FFE3]/80 leading-relaxed'>
-                All our momos are steamed in 100% renewable natural bamboo. Our takeaway packaging is 100% plastic-free and biodegradable, keeping our planet as happy as our bellies!
+                We steam in natural bamboo baskets and pack takeaway orders in neat, plastic-free boxes that keep momos hot.
               </p>
             </div>
           </div>
@@ -99,10 +99,10 @@ const About = () => {
       <div className='w-full mb-8 md:mb-16'>
         <div className='text-center mb-12'>
           <span className='text-[13px] md:text-[15px] font-bold bg-[#ECD8A0] px-4 py-1.5 rounded-full text-brown uppercase tracking-wider'>
-            MEET THE ARTISANS
+            MEET OUR TEAM
           </span>
           <h2 className='text-[32px] md:text-[50px] leading-[40px] md:leading-[58px] font-[500] text-brown mt-3'>
-            The faces behind <span className='font-libre font-medium italic text-[#024535]'>the magic</span>
+            The people behind <span className='font-libre font-medium italic text-[#024535]'>the taste</span>
           </h2>
         </div>
         
@@ -113,16 +113,16 @@ const About = () => {
               <img 
                 src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=600&q=80" 
                 className='w-full h-full object-cover' 
-                alt="Head Dumpling Chef Tenzin Dorjee" 
+                alt="Head Chef Tenzin Dorjee" 
               />
               <span className='absolute bottom-3 right-3 bg-[#024535] text-[#ECD8A0] text-xs font-bold px-2.5 py-1 rounded-full'>
                 Head Chef
               </span>
             </div>
             <h3 className='text-[22px] font-bold text-brown'>Tenzin Dorjee</h3>
-            <p className='text-sm text-[#024535] font-semibold mb-2'>Master Dumpling Craftsman & Co-Founder</p>
+            <p className='text-sm text-[#024535] font-semibold mb-2'>Head Chef & Co-Founder</p>
             <p className='text-xs text-brown/80 leading-relaxed italic'>
-              "Dumpling craft is a meditation. Folded with care, each momo carries warmth, memories, and ancestral Himalayan soul."
+              "Making good momos takes patience. Every piece should feel soft, warm, and full of taste."
             </p>
           </div>
 
@@ -132,16 +132,16 @@ const About = () => {
               <img 
                 src="https://images.unsplash.com/photo-1583394293214-28ded15ee548?auto=format&fit=crop&w=600&q=80" 
                 className='w-full h-full object-cover' 
-                alt="Chutney Alchemist Maya Shrestha" 
+                alt="Chutney Specialist Maya Shrestha" 
               />
               <span className='absolute bottom-3 right-3 bg-[#D32F2F] text-white text-xs font-bold px-2.5 py-1 rounded-full'>
                 Chutney Lead
               </span>
             </div>
             <h3 className='text-[22px] font-bold text-brown'>Maya Shrestha</h3>
-            <p className='text-sm text-[#024535] font-semibold mb-2'>Chutney Alchemist & Spice Specialist</p>
+            <p className='text-sm text-[#024535] font-semibold mb-2'>Chutney & Masala Head</p>
             <p className='text-xs text-brown/80 leading-relaxed italic'>
-              "A momo without great chutney is like a story without words. Our slow-roasted firecracker red dip is my love letter to spice!"
+              "Momos are incomplete without great chutney. Our spicy red dip is made fresh every single day!"
             </p>
           </div>
 
@@ -151,16 +151,16 @@ const About = () => {
               <img 
                 src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=600&q=80" 
                 className='w-full h-full object-cover' 
-                alt="General Manager Liam Nguyen" 
+                alt="Store Manager Rohan Kulkarni" 
               />
               <span className='absolute bottom-3 right-3 bg-[#ECD8A0] text-brown text-xs font-bold px-2.5 py-1 rounded-full'>
                 Store Lead
               </span>
             </div>
-            <h3 className='text-[22px] font-bold text-brown'>Liam Nguyen</h3>
-            <p className='text-sm text-[#024535] font-semibold mb-2'>Hospitality & Customer Experience Director</p>
+            <h3 className='text-[22px] font-bold text-brown'>Rohan Kulkarni</h3>
+            <p className='text-sm text-[#024535] font-semibold mb-2'>Store Manager</p>
             <p className='text-xs text-brown/80 leading-relaxed italic'>
-              "The moment someone bites into their first jhol momo and smiles with delight — that's why we open our doors every single day."
+              "Seeing people smile after their first bite of hot jhol momo is what makes our day."
             </p>
           </div>
         </div>
@@ -170,28 +170,28 @@ const About = () => {
       <div className='w-full flex flex-col lg:flex-row items-center justify-between mb-8 md:mb-16 gap-10'>
         <div className='w-full lg:w-[580px]'>
           <span className='text-[13px] md:text-[15px] font-semibold bg-[#ECD8A0] w-fit px-4 py-1 rounded-full text-brown mb-4 inline-block'>
-            OUR EVOLUTION
+            OUR JOURNEY
           </span>
           <h2 className='text-[32px] md:text-[50px] leading-[40px] md:leading-[58px] font-[500] text-brown mb-6'>
-            Milestones & <span className='font-libre font-medium italic text-[#024535]'>steamy memories</span>
+            How we <span className='font-libre font-medium italic text-[#024535]'>grew</span>
           </h2>
           
           <div className='space-y-4'>
             <div className='border-l-4 border-[#024535] pl-4 py-1.5 bg-[#FFFCED] rounded-r-lg'>
-              <p className='font-bold text-brown text-base'>2018 — The Wooden Cart</p>
-              <p className='text-xs md:text-sm text-brown/80'>Started with one bamboo steamer basket at Melbourne's Queen Victoria Night Market.</p>
+              <p className='font-bold text-brown text-base'>2018 — Our First Small Cart</p>
+              <p className='text-xs md:text-sm text-brown/80'>Started with one steamer basket at a busy evening lane in Dadar.</p>
             </div>
             <div className='border-l-4 border-[#ECD8A0] pl-4 py-1.5 bg-[#FFFCED] rounded-r-lg'>
-              <p className='font-bold text-brown text-base'>2020 — Flagship Momo Parlor</p>
-              <p className='text-xs md:text-sm text-brown/80'>Opened our permanent cozy home on Dumpling Lane in Melbourne CBD.</p>
+              <p className='font-bold text-brown text-base'>2020 — First Shop in Bandra</p>
+              <p className='text-xs md:text-sm text-brown/80'>Opened our cozy shop on Hill Road, Bandra West, Mumbai.</p>
             </div>
             <div className='border-l-4 border-[#024535] pl-4 py-1.5 bg-[#FFFCED] rounded-r-lg'>
-              <p className='font-bold text-brown text-base'>2022 — Best Dumpling Award</p>
-              <p className='text-xs md:text-sm text-brown/80'>Voted "Best Street-Style Dumplings in Victoria" with over 150,000 momos devoured!</p>
+              <p className='font-bold text-brown text-base'>2022 — Local Favorite</p>
+              <p className='text-xs md:text-sm text-brown/80'>Loved by foodies from Andheri, Bandra, and Dadar — over 1,50,000 plates served!</p>
             </div>
             <div className='border-l-4 border-[#ECD8A0] pl-4 py-1.5 bg-[#FFFCED] rounded-r-lg'>
-              <p className='font-bold text-brown text-base'>Today — Live Event Catering</p>
-              <p className='text-xs md:text-sm text-brown/80'>Bringing live steaming stations, kurkure crunch bars, and party platters across Victoria.</p>
+              <p className='font-bold text-brown text-base'>Today — Live Party Catering</p>
+              <p className='text-xs md:text-sm text-brown/80'>Setting up hot momo stalls for parties across Mumbai, Thane, and Navi Mumbai.</p>
             </div>
           </div>
         </div>
@@ -201,14 +201,14 @@ const About = () => {
           <div>
             <div className='flex items-center gap-3 mb-4'>
               <CuteDumpling size={48} expression="happy" />
-              <h3 className='text-[26px] md:text-[32px] font-libre italic text-[#ECD8A0]'>Join Our Family</h3>
+              <h3 className='text-[26px] md:text-[32px] font-libre italic text-[#ECD8A0]'>Work With Us</h3>
             </div>
             <p className='text-sm md:text-base leading-relaxed text-[#F4FFE3]/90 mb-6'>
-              Passionate about great food, vibrant hospitality, and spreading the joy of authentic Himalayan dumplings? We're always welcoming passionate cooks and floor hosts!
+              Love good food and friendly people? We're always looking for hardworking cooks and helpers for our Bandra shop.
             </p>
           </div>
           <button className='button-variant bg-[#ECD8A0] text-brown font-bold hover:bg-[#F4E6B0] w-full'>
-            Careers at Momo Magic 🥟
+            Join Momo Magic 🥟
           </button>
         </div>
       </div>

@@ -9,42 +9,42 @@ const Catering = () => {
   const packages = [
     {
       id: 'office',
-      title: 'The Office Dumpling Feast',
+      title: 'Office Party Pack',
       people: '15 - 30 Guests',
       price: '₹75',
       per: 'per person',
       features: [
-        'Classic Steamed Veg & Juicy Chicken Momos (6 pcs/person)',
-        'Twin House Chutneys (Red Chili & Sesame Achar)',
-        'Eco-friendly bamboo plates, napkins & wooden picks',
-        'Hot insulated thermal boxes delivered on time'
+        'Steamed Veg & Chicken Momos (6 pcs/person)',
+        'Two Chutneys (Red Chili & Tomato Sesame)',
+        'Plates, napkins, and toothpicks included',
+        'Delivered hot in insulated boxes'
       ]
     },
     {
       id: 'fiesta',
       popular: true,
-      title: 'The Street Food Fiesta',
+      title: 'Street Style Party Pack',
       people: '30 - 80 Guests',
       price: '₹100',
       per: 'per person',
       features: [
-        'Steamed, Crispy Kothey & Kurkure Crunchy Momos (8 pcs/person)',
-        'Full Chutney Bar (All 3 signature dips + spicy mayo)',
-        'Live Bamboo Steaming Setup & Chef on site (2 hrs)',
-        'Himalayan Spiced Lemon Iced Tea dispensers included'
+        'Steamed, Kothey & Kurkure Momos (8 pcs/person)',
+        'All 3 fresh chutneys + spicy mayo',
+        'Live steamer stall & staff for 2 hrs',
+        'Chilled lemon iced tea included'
       ]
     },
     {
       id: 'banquet',
-      title: 'Royal Himalayan Banquet',
+      title: 'Grand Wedding & Event Pack',
       people: '80+ Guests',
       price: '₹125',
       per: 'per person',
       features: [
-        'Unlimited Momos including Fiery Jhol & Afghani Creamy (10 pcs/person)',
-        'Live Chef Station with sizzling wok displays',
-        'Molten Belgian Choco-Lava Dessert Momos included',
-        'Mango Cardamom Lassi & Himalayan Coolers'
+        'Full menu including Jhol & Creamy Malai Momos (10 pcs/person)',
+        'Live chef counter with hot gravy momos',
+        'Chocolate Lava Momos for dessert',
+        'Mango Lassi & cold drinks included'
       ]
     }
   ];
@@ -56,18 +56,18 @@ const Catering = () => {
       <div className='w-full text-center max-w-[800px] mx-auto'>
         <div className='inline-flex items-center gap-2 bg-[#ECD8A0] px-4 py-1.5 rounded-full text-brown mb-4 shadow-sm'>
           <BambooSteamer size={26} />
-          <span className='text-[13px] md:text-[15px] font-bold tracking-wider uppercase'>MOMO CATERING & LIVE STATIONS</span>
+          <span className='text-[13px] md:text-[15px] font-bold tracking-wider uppercase'>MOMO CATERING & LIVE STALLS</span>
         </div>
 
         <h1 className='text-[40px] md:text-[76px] leading-[48px] md:leading-[84px] font-[500] text-brown mb-4'>
           Let's cater,<br />
-          <span className='font-libre font-medium italic text-[#024535]'>with steamy joy! 🥟</span>
+          <span className='font-libre font-medium italic text-[#024535]'>hot & fresh! 🥟</span>
         </h1>
 
         <div className='w-28 h-1 bg-[#ECD8A0] mx-auto mb-6 rounded-full'></div>
 
         <p className='text-[18px] md:text-[22px] leading-[28px] md:leading-[34px] text-brown/90 max-w-[720px] mx-auto'>
-          Transform your birthday, wedding, or corporate event with hot bamboo steamers, sizzling crunchy kothey, and our legendary chutney bar!
+          Make your birthday, wedding, or office party fun with hot steamed momos, crispy kothey, and spicy chutneys across Mumbai, Thane, and Navi Mumbai!
         </p>
       </div>
 
@@ -78,10 +78,10 @@ const Catering = () => {
           <div className='bg-[#ECD8A0] p-4 rounded-full mb-4'>
             <FaUtensils className='text-brown text-2xl' />
           </div>
-          <h3 className='text-[22px] font-bold text-brown mb-2'>Just your</h3>
-          <p className='text-[28px] md:text-[32px] font-libre italic text-[#004233] mb-3'>appetite & smiles</p>
+          <h3 className='text-[22px] font-bold text-brown mb-2'>Just bring</h3>
+          <p className='text-[28px] md:text-[32px] font-libre italic text-[#004233] mb-3'>your hunger</p>
           <p className='text-sm text-brown/80 leading-relaxed'>
-            We handle everything: live steaming burners, bamboo displays, eco-friendly tableware, and full cleanup.
+            We take care of everything — steamers, setup, plates, serving, and cleaning up afterwards.
           </p>
         </div>
 
@@ -90,10 +90,10 @@ const Catering = () => {
           <div className='bg-[#ECD8A0] p-4 rounded-full mb-4'>
             <FaHeart className='text-brown text-2xl' />
           </div>
-          <h3 className='text-[22px] font-bold text-brown mb-2'>Tailored</h3>
-          <p className='text-[28px] md:text-[32px] font-libre italic text-[#004233] mb-3'>momo platters</p>
+          <h3 className='text-[22px] font-bold text-brown mb-2'>Custom</h3>
+          <p className='text-[28px] md:text-[32px] font-libre italic text-[#004233] mb-3'>momo menu</p>
           <p className='text-sm text-brown/80 leading-relaxed'>
-            Curated menus for vegetarians, vegans, halal, and spice preferences from mild herb dips to fiery red chili.
+            Veg, Jain, and chicken options available — from mild dips to extra spicy red chutney.
           </p>
         </div>
 
@@ -102,10 +102,10 @@ const Catering = () => {
           <div className='bg-[#ECD8A0] p-4 rounded-full mb-4'>
             <FaCalendarAlt className='text-brown text-2xl' />
           </div>
-          <h3 className='text-[22px] font-bold text-brown mb-2'>Book your</h3>
-          <p className='text-[28px] md:text-[32px] font-libre italic text-[#004233] mb-3'>dumpling celebration</p>
+          <h3 className='text-[22px] font-bold text-brown mb-2'>Easy</h3>
+          <p className='text-[28px] md:text-[32px] font-libre italic text-[#004233] mb-3'>party booking</p>
           <p className='text-sm text-brown/80 leading-relaxed'>
-            Quick online date booking with guaranteed on-time delivery and dedicated event coordinator support.
+            Quick booking with on-time delivery and full support for your event day.
           </p>
         </div>
       </div>
@@ -114,10 +114,10 @@ const Catering = () => {
       <div className='w-full mb-8 md:mb-12'>
         <div className='text-center mb-8'>
           <span className='text-xs md:text-sm font-bold bg-[#ECD8A0] px-4 py-1 rounded-full text-brown uppercase tracking-wider'>
-            EVENT PACKAGES
+            PARTY PACKAGES
           </span>
           <h2 className='text-[30px] md:text-[44px] font-semibold text-brown mt-2'>
-            Choose your <span className='font-libre italic text-[#024535]'>momo feast</span>
+            Pick your <span className='font-libre italic text-[#024535]'>party pack</span>
           </h2>
         </div>
 
@@ -182,21 +182,21 @@ const Catering = () => {
           <CuteDumpling size={52} expression="happy" />
         </div>
         <h2 className='text-[30px] md:text-[42px] font-[500] mb-4 text-[#ECD8A0]'>
-          Ready to plan your momo celebration?
+          Ready to book momos for your party?
         </h2>
         <p className='text-sm md:text-base text-[#F4FFE3]/90 max-w-[620px] mx-auto mb-8'>
-          Tell us your event date, estimated guests, and favorite momo styles. Our catering director will contact you within 24 hours with a custom quote!
+          Share your event date, area in Mumbai, and number of guests. Our team will call you within 24 hours with a simple quote!
         </p>
         <div className='flex flex-col sm:flex-row justify-center gap-4'>
           <Link to="/menu">
             <button className='button-variant bg-[#ECD8A0] text-brown hover:bg-[#F4E6B0] px-8 py-3.5 text-[18px] font-bold flex items-center justify-center gap-2'>
-              <span>View Catering Menu</span>
+              <span>See Menu</span>
               <FaArrowRight />
             </button>
           </Link>
           <Link to="/contact">
             <button className='button-variant bg-transparent border-2 border-[#ECD8A0] text-[#ECD8A0] hover:bg-[#174a37] px-8 py-3.5 text-[18px] font-bold flex items-center justify-center gap-2'>
-              <span>Contact Event Specialist</span>
+              <span>Contact Us</span>
               <FaArrowRight />
             </button>
           </Link>
@@ -206,12 +206,12 @@ const Catering = () => {
       {/* 5. TESTIMONIAL SECTION (Original styling preserved) */}
       <div className='w-full max-w-[850px] bg-[#F8F5EC] p-8 md:p-12 rounded-2xl border-2 border-[#ECD8A0] text-center shadow-sm'>
         <p className='text-[18px] md:text-[24px] font-libre italic leading-[28px] md:leading-[36px] text-brown mb-6'>
-          "Momo Magic's live bamboo catering made our company retreat unforgettable! The dumplings were steaming hot, juicy, and our international team couldn't get enough of the spicy sesame jhol dip."
+          "Momo Magic's live stall made our office party in Lower Parel a huge hit! The momos were piping hot and everyone loved the spicy red chutney."
         </p>
         <div className='flex items-center justify-center gap-2'>
           <CuteDumpling size={24} expression="eating" />
           <p className='text-[18px] font-bold text-[#004233]'>
-            — Sarah K., Corporate Events Director
+            — Pooja Nair, Office Event Organizer, Lower Parel
           </p>
         </div>
       </div>

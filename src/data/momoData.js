@@ -1,13 +1,13 @@
-// Curated momo data with rich descriptions, spice indicators, and mouth-watering photography
+// Momo menu, drinks, chutneys, and customer reviews
 
 export const MOMO_BRAND = {
   name: "MOMO MAGIC",
-  tagline: "Handcrafted Himalayan Momos",
-  subtagline: "Steamy bites, juicy delights! 🥟✨",
-  city: "Melbourne",
-  address: "42 Dumpling Lane, CBD, Melbourne VIC 3000",
-  phone: "+61 3 9876 5432",
-  email: "hello@momomagic.com.au",
+  tagline: "Fresh & Hot Momos",
+  subtagline: "Soft, juicy, and super tasty! 🥟✨",
+  city: "Mumbai",
+  address: "Shop 12, Hill Road, Bandra West, Mumbai 400050",
+  phone: "+91 98200 12345",
+  email: "hello@momomagic.in",
   hours: "Mon - Sun: 11:30 AM – 10:30 PM",
 };
 
@@ -23,144 +23,144 @@ export const FEATURED_MOMOS = [
     pieces: '8 pcs',
     badge: 'Bestseller',
     spiciness: 'Mild 🌿',
-    description: 'Thin translucent dough stuffed with garden-fresh cabbage, carrot, paneer, scallions, and secret Himalayan herbal spices. Steamed in real bamboo.',
+    description: 'Soft thin dough filled with fresh cabbage, carrot, paneer, spring onions, and tasty spices. Steamed hot in bamboo baskets.',
     image: 'https://images.unsplash.com/photo-1541696432-82c6da8ce7bf?auto=format&fit=crop&w=600&q=80',
-    chutney: 'Served with Firecracker Chili Chutney & Sesame Tomato Dip'
+    chutney: 'With Spicy Red Chutney & Tomato Dip'
   },
   {
     id: 'steamed-chicken',
-    name: 'Juicy Chicken Himalayan Momos',
+    name: 'Juicy Chicken Momos',
     price: '₹55',
     pieces: '8 pcs',
-    badge: "Chef's Kiss",
+    badge: "Chef's Pick",
     spiciness: 'Medium 🌶️',
-    description: 'Succulent minced chicken mixed with sweet onions, roasted ginger, garlic, and rich aromatic broth that bursts with every bite.',
+    description: 'Soft and juicy chicken mixed with sweet onions, fresh ginger, garlic, and light spices. Full of flavor in every bite.',
     image: 'https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?auto=format&fit=crop&w=600&q=80',
-    chutney: 'Served with Traditional Himalayan Spicy Tomato Dip'
+    chutney: 'With Spicy Tomato Chutney'
   },
   {
     id: 'kothey-pan-fried',
     name: 'Crispy Bottom Kothey Momos',
     price: '₹60',
     pieces: '8 pcs',
-    badge: 'Crunchy Fav',
+    badge: 'Crispy Fav',
     spiciness: 'Medium 🌶️',
-    description: 'Half-steamed, half pan-seared to golden crunchy perfection on the bottom while staying pillowy soft on top. Filled with savory chicken or paneer.',
+    description: 'Soft steamed top with a golden crispy bottom. Available in veg, paneer, or chicken filling.',
     image: 'https://images.unsplash.com/photo-1496116218417-1a781b1c416c?auto=format&fit=crop&w=600&q=80',
-    chutney: 'Served with Sweet Garlic Soy Dip'
+    chutney: 'With Garlic Soy Chutney'
   },
   {
     id: 'jhol-momos',
-    name: 'Fiery Kathmandu Jhol Momos',
+    name: 'Spicy Jhol Momos',
     price: '₹65',
     pieces: '8 pcs',
-    badge: 'Authentic Specialty',
-    spiciness: 'Fiery Spicy 🔥🔥',
-    description: 'Juicy steamed momos submerged in a warm, fragrant sesame, soybean, tomato, and Sichuan pepper broth. Ultimate comfort food!',
+    badge: 'Must Try',
+    spiciness: 'Very Spicy 🔥🔥',
+    description: 'Hot steamed momos served in a warm, tasty tomato and sesame soup. Perfect comfort food for Mumbai rains!',
     image: 'https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=600&q=80',
-    chutney: 'Submerged in Spiced Sesame-Tomato Jhol Broth'
+    chutney: 'Served in Warm Spicy Jhol Soup'
   },
   {
     id: 'kurkure-crunch',
-    name: 'Super Crunchy Kurkure Momos',
+    name: 'Crunchy Kurkure Momos',
     price: '₹60',
     pieces: '6 pcs',
-    badge: 'Street Style Icon',
-    spiciness: 'Hot 🌶️🔥',
-    description: 'Coated in a seasoned crunchy cornflake crust, deep-fried till golden crackle, and tossed with zesty peri-peri spice dust.',
+    badge: 'Street Fav',
+    spiciness: 'Spicy 🌶️🔥',
+    description: 'Coated in crunchy crumbs, fried till golden and crispy, and topped with tasty peri-peri masala.',
     image: 'https://images.unsplash.com/photo-1582878826629-29b7ad1cdc43?auto=format&fit=crop&w=600&q=80',
-    chutney: 'Served with Spicy Tandoori Mayo & Mint Dip'
+    chutney: 'With Tandoori Mayo & Mint Chutney'
   },
   {
     id: 'afghani-malai',
-    name: 'Royal Afghani Creamy Momos',
+    name: 'Creamy Malai Momos',
     price: '₹65',
     pieces: '8 pcs',
     badge: 'Rich & Creamy',
-    spiciness: 'Mild & Rich 🧀',
-    description: 'Charcoal-infused momos tossed in rich cashew cream, melted butter, crushed black pepper, and fragrant kasuri methi.',
+    spiciness: 'Mild & Creamy 🧀',
+    description: 'Soft momos mixed in rich creamy gravy with butter, black pepper, and fresh herbs.',
     image: 'https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=600&q=80',
-    chutney: 'Served with Mint Chutney & Pickled Onions'
+    chutney: 'With Mint Chutney & Onions'
   },
   {
     id: 'chili-garlic-tossed',
-    name: 'Schezwan Chili Garlic Momos',
+    name: 'Schezwan Chili Momos',
     price: '₹60',
     pieces: '8 pcs',
-    badge: 'Sizzling Sensation',
-    spiciness: 'Extra Hot 🔥🔥🔥',
-    description: 'Crispy fried dumplings wok-tossed with fiery red chilies, bell peppers, crunchy scallions, and dark soy garlic glaze.',
+    badge: 'Hot & Spicy',
+    spiciness: 'Extra Spicy 🔥🔥🔥',
+    description: 'Crispy fried momos tossed in spicy Schezwan sauce with red chilies, capsicum, onions, and garlic.',
     image: 'https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=600&q=80',
-    chutney: 'Tossed directly in Fiery Wok Gravy'
+    chutney: 'Tossed in Spicy Schezwan Gravy'
   },
   {
     id: 'choco-lava',
-    name: 'Molten Choco-Lava Momos',
+    name: 'Chocolate Lava Momos',
     price: '₹45',
     pieces: '4 pcs',
-    badge: 'Sweet Tooth',
-    spiciness: 'Sweet Dessert 🍫',
-    description: 'Delicate steamed dumplings stuffed with gooey Belgian dark chocolate, dusted with powdered sugar, and served with vanilla ice cream drizzle.',
+    badge: 'Sweet Treat',
+    spiciness: 'Sweet 🍫',
+    description: 'Warm steamed momos filled with melted dark chocolate, topped with sweet sugar dust.',
     image: 'https://images.unsplash.com/photo-1541696432-82c6da8ce7bf?auto=format&fit=crop&w=600&q=80',
-    chutney: 'Served with Warm Chocolate Fudge Sauce'
+    chutney: 'With Warm Chocolate Sauce'
   }
 ];
 
 export const BEVERAGES = [
   {
-    name: 'Himalayan Spiced Lemon Iced Tea',
+    name: 'Spiced Lemon Iced Tea',
     price: '₹25',
-    description: 'Brewed Darjeeling black tea infused with fresh mint, lemon zest, and wild mountain spices.'
+    description: 'Cool black tea with fresh mint, lemon, and light masala.'
   },
   {
     name: 'Mango Cardamom Lassi',
     price: '₹35',
-    description: 'Thick and creamy yogurt blended with sweet Alphonso mango pulp and fragrant green cardamom.'
+    description: 'Thick sweet dahi blended with mango pulp and elaichi.'
   },
   {
-    name: 'Sparkling Guava Chili Fizz',
+    name: 'Guava Chili Cooler',
     price: '₹30',
-    description: 'Pink guava nectar with sparkling soda, pink Himalayan salt rim, and a whisper of chili kick.'
+    description: 'Sweet pink guava drink with soda, lemon, and a little chili-salt.'
   },
   {
-    name: 'Artisanal Masala Chai',
+    name: 'Hot Masala Chai',
     price: '₹20',
-    description: 'Slow-simmered whole milk tea with ginger, cardamom, cinnamon, and whole spices.'
+    description: 'Fresh milk tea boiled with ginger, elaichi, and cinnamon.'
   }
 ];
 
 export const CHUTNEYS = [
   {
-    name: 'Firecracker Red Chili Dip',
+    name: 'Spicy Red Chili Chutney',
     spice: '🔥🔥🔥',
-    notes: 'Sun-dried Himalayan red chilies, roasted garlic, vinegar, and sesame oil.'
+    notes: 'Made fresh with red chilies, roasted garlic, and sesame oil.'
   },
   {
-    name: 'Himalayan Sesame-Tomato Achar',
+    name: 'Tomato Sesame Chutney',
     spice: '🌶️',
-    notes: 'Roasted tomatoes, nutty toasted sesame paste, lemon juice, and fresh cilantro.'
+    notes: 'Roasted tomatoes, toasted til (sesame), lemon juice, and fresh coriander.'
   },
   {
-    name: 'Mint Herb & Garlic Yogurt',
+    name: 'Mint Garlic Dahi Dip',
     spice: '🌿',
-    notes: 'Cooling garden mint, cilantro, roasted cumin, and whipped strained yogurt.'
+    notes: 'Cool curd mixed with fresh pudina, coriander, cumin, and garlic.'
   }
 ];
 
 export const REVIEWS = [
   {
-    quote: "Hands down the juiciest momos in Melbourne! The Jhol momos reminded me of the streets of Kathmandu. The cozy atmosphere and cute stickers everywhere just made my day!",
-    author: "Jack Wynd",
-    role: "Food Critic & Regular"
+    quote: "Hands down the best momos in Bandra! The jhol momos are amazing during Mumbai rains. Soft, hot, and full of taste!",
+    author: "Rohan Mehta",
+    role: "Regular Customer, Bandra"
   },
   {
-    quote: "The Kurkure crunch momos are mind-blowing! Crispy on the outside, burst of piping-hot savory juice inside. Plus the staff is so warm and welcoming.",
+    quote: "The kurkure momos are super crunchy! Hot and juicy inside, and the red chutney is just perfect. My whole gang loves this place.",
     author: "Priya Sharma",
-    role: "Local Foodie"
+    role: "Food Lover, Andheri"
   },
   {
-    quote: "We ordered their live Momo Counter catering for our anniversary party, and our guests couldn't stop raving about the fiery dips and fresh bamboo steamers!",
-    author: "Liam & Chen",
-    role: "Catering Customer"
+    quote: "We booked their live momo stall for our anniversary party in Dadar. Every guest loved the hot steamed momos and spicy dips!",
+    author: "Neha & Arjun",
+    role: "Party Catering Customers, Dadar"
   }
 ];

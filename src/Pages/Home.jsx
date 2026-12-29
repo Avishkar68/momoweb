@@ -17,39 +17,43 @@ const Home = () => {
   const [selectedReview, setSelectedReview] = useState(0);
 
   return (
-    <div className='w-full flex flex-col items-center justify-center gap-8 md:gap-14 py-6 md:py-12 px-4 md:px-8 max-w-[1280px] mx-auto'>
+    <div className='w-full flex flex-col items-center justify-center gap-8 md:gap-14 py-5 md:py-12 px-4 md:px-8 max-w-[1280px] mx-auto'>
       
       {/* 1. HERO SECTION */}
-      <div className='w-full flex flex-col lg:flex-row items-center justify-between mb-8 md:mb-16 gap-10'>
+      <div className='w-full flex flex-col lg:flex-row items-center justify-between mb-6 md:mb-16 gap-8 lg:gap-12'>
         {/* Left text column */}
-        <div className='w-full lg:w-[580px] font-inter text-center lg:text-left relative'>
+        <div className='w-full lg:flex-1 lg:max-w-[660px] font-inter text-center lg:text-left relative'>
           
           {/* Cute Greeting Pill */}
-          <div className='flex items-center justify-center lg:justify-start gap-2 mb-4'>
-            <span className='text-[13px] md:text-[15px] font-bold bg-[#ECD8A0] px-4 py-1.5 rounded-full text-brown inline-flex items-center gap-2 shadow-sm'>
-              <span>🥟</span> MELBOURNE'S FAVORITE MOMO HAVEN
+          <div className='flex items-center justify-center lg:justify-start gap-2 mb-3.5 sm:mb-5'>
+            <span className='text-[11px] sm:text-[12px] md:text-[13px] font-bold tracking-wider bg-[#ECD8A0] px-3.5 sm:px-4 py-1 sm:py-1.5 rounded-full text-brown inline-flex items-center gap-1.5 sm:gap-2 shadow-sm'>
+              <span>🥟</span> MUMBAI'S FAVORITE MOMO SHOP
             </span>
           </div>
 
-          <h1 className='text-[32px] sm:text-[46px] md:text-[76px] leading-[38px] sm:leading-[52px] md:leading-[84px] font-[500] text-brown mb-6'>
-            Delicious <span className='font-libre font-medium italic text-[#024535]'>momos,</span><br />
-            steamy <span className='font-libre font-medium italic text-[#9B2C2C]'>delights.</span>
+          <h1 className='text-[33px] sm:text-[46px] lg:text-[46px] xl:text-[62px] leading-[1.12] tracking-[-0.02em] font-semibold text-brown mb-3.5 sm:mb-5'>
+            <span className='block sm:whitespace-nowrap'>
+              Hot &amp; tasty <span className='font-libre font-medium italic text-[#024535]'>momos,</span>
+            </span>
+            <span className='block sm:whitespace-nowrap'>
+              fresh <span className='font-libre font-medium italic text-[#9B2C2C]'>every day.</span>
+            </span>
           </h1>
 
-          <p className='text-[16px] md:text-[20px] leading-[26px] md:leading-[32px] text-brown/90 mb-8 max-w-[520px] mx-auto lg:mx-0'>
-            Handcrafted Himalayan dumplings folded with love, steamed in natural bamboo baskets to juicy perfection, and dipped in our signature firecracker chutneys.
+          <p className='text-[14px] sm:text-[16px] md:text-[18px] leading-[1.55] sm:leading-[1.6] text-brown/85 mb-5 sm:mb-7 max-w-[330px] sm:max-w-[490px] mx-auto lg:mx-0'>
+            Soft, juicy momos folded by hand, steamed hot in bamboo baskets, and served with our tasty spicy chutneys.
           </p>
 
-          <div className='flex flex-wrap items-center justify-center lg:justify-start gap-4'>
-            <Link to="/menu">
-              <button className='button-variant flex items-center gap-2 text-lg'>
+          <div className='flex flex-row flex-wrap sm:flex-nowrap items-center justify-center lg:justify-start gap-2.5 sm:gap-4 w-full sm:w-auto max-w-[360px] sm:max-w-none mx-auto lg:mx-0'>
+            <Link to="/menu" className='flex-1 sm:flex-none'>
+              <button className='button-variant w-full sm:w-auto rounded-xl flex items-center justify-center gap-1.5 sm:gap-2 px-3 sm:px-6 py-2.5 sm:py-3 text-[14px] sm:text-[17px] font-semibold whitespace-nowrap'>
                 <span>Explore Menu</span>
                 <span>🥢</span>
               </button>
             </Link>
             <button 
               onClick={() => setIsBookingOpen(true)}
-              className='button-variant bg-[#024535] text-[#ECD8A0] hover:bg-[#013529] flex items-center gap-2 text-lg'
+              className='button-variant flex-1 sm:flex-none bg-[#024535] text-[#ECD8A0] hover:bg-[#013529] rounded-xl flex items-center justify-center gap-1.5 sm:gap-2 px-3 sm:px-6 py-2.5 sm:py-3 text-[14px] sm:text-[17px] font-semibold whitespace-nowrap'
             >
               <span>Book a Table</span>
               <span>🥟</span>
@@ -57,50 +61,63 @@ const Home = () => {
           </div>
 
           {/* Cute Feature Badges */}
-          <div className='mt-8 pt-6 border-t border-[#ECD8A0]/60 flex flex-wrap items-center justify-center lg:justify-start gap-4'>
-            <JuicyBadge text="100% JUICY" subtext="24 PLEAT CRUNCH" />
-            <JuicyBadge text="FRESH STEAMED" subtext="EVERY 15 MINS" />
-            <span className='text-xs font-semibold text-brown/80 bg-[#FFFCED] px-3 py-1.5 rounded-full border border-[#ECD8A0]'>
-              🌶️ 3 House Chutneys
-            </span>
+          <div className='mt-5 sm:mt-7 pt-4 sm:pt-5 border-t border-[#ECD8A0]/60'>
+            <div className='hidden sm:flex flex-wrap items-center justify-center lg:justify-start gap-3'>
+              <JuicyBadge text="100% JUICY" subtext="HAND-FOLDED DAILY" />
+              <JuicyBadge text="FRESH STEAMED" subtext="SERVED HOT" />
+              <span className='text-xs font-semibold text-brown/80 bg-[#FFFCED] px-3 py-1.5 rounded-full border border-[#ECD8A0]'>
+                🌶️ 3 Fresh Chutneys
+              </span>
+            </div>
+            <div className='flex sm:hidden items-center justify-center gap-2'>
+              <span className='text-[11px] font-semibold text-brown bg-[#FFFCED] px-2.5 py-1 rounded-full border border-[#ECD8A0] whitespace-nowrap'>
+                🥟 Fresh Daily
+              </span>
+              <span className='text-[11px] font-semibold text-brown bg-[#FFFCED] px-2.5 py-1 rounded-full border border-[#ECD8A0] whitespace-nowrap'>
+                🎋 Steamed Hot
+              </span>
+              <span className='text-[11px] font-semibold text-brown bg-[#FFFCED] px-2.5 py-1 rounded-full border border-[#ECD8A0] whitespace-nowrap'>
+                🌶️ 3 Chutneys
+              </span>
+            </div>
           </div>
         </div>
 
         {/* Right Visual Image with Cute Stickers */}
-        <div className='w-full lg:w-[540px] relative flex justify-center items-center'>
+        <div className='w-full lg:w-[440px] xl:w-[500px] lg:shrink-0 relative flex justify-center items-center px-1 sm:px-0 mt-1 lg:mt-0'>
           {/* Main Visual Card */}
-          <div className='relative w-full max-w-[480px] h-[340px] md:h-[460px] rounded-3xl overflow-hidden shadow-2xl border-4 border-white rotate-1 md:rotate-2 group'>
+          <div className='relative w-full max-w-[480px] h-[250px] sm:h-[360px] md:h-[460px] rounded-3xl overflow-hidden shadow-xl border-4 border-white rotate-0 sm:rotate-1 md:rotate-2 group'>
             <img 
               src="https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?auto=format&fit=crop&w=1000&q=80" 
               className='w-full h-full object-cover transition-transform duration-700 group-hover:scale-105' 
-              alt="Freshly steamed Himalayan Momos in bamboo basket" 
+              alt="Freshly steamed momos in a bamboo basket" 
             />
             {/* Gradient Overlay with tag */}
-            <div className='absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent flex items-end p-6'>
+            <div className='absolute inset-0 bg-gradient-to-t from-black/65 via-black/10 to-transparent flex items-end p-4 sm:p-6 pr-32 sm:pr-40'>
               <div className='text-white'>
-                <p className='text-xs font-bold uppercase tracking-widest text-[#ECD8A0]'>Fresh From The Steamer</p>
-                <p className='text-xl font-libre italic'>Bamboo Steamed Chicken & Veg Momos</p>
+                <p className='text-[10px] sm:text-xs font-bold uppercase tracking-widest text-[#ECD8A0]'>Fresh & Hot</p>
+                <p className='text-base sm:text-xl font-libre italic leading-snug'>Steamed Veg & Chicken Momos</p>
               </div>
             </div>
           </div>
 
           {/* Cute Floating Sticker 1: Top-Right Winking Momo */}
-          <div className='absolute -top-6 -right-2 md:-right-6 z-20 animate-float-subtle'>
-            <div className='bg-white/95 p-3 rounded-2xl shadow-xl border-2 border-[#ECD8A0] flex flex-col items-center rotate-6 hover:rotate-0 transition-transform'>
-              <CuteDumpling size={64} expression="wink" />
-              <span className='text-[10px] font-bold text-brown mt-1 bg-[#ECD8A0] px-2 py-0.5 rounded-full'>
+          <div className='absolute -top-5 right-1 sm:-top-5 sm:-right-2 md:-right-6 z-20 animate-float-subtle'>
+            <div className='bg-white/95 p-1.5 sm:p-2.5 md:p-3 rounded-2xl shadow-lg border-2 border-[#ECD8A0] flex flex-col items-center rotate-6 hover:rotate-0 transition-transform'>
+              <CuteDumpling size={64} expression="wink" className='w-10 h-10 sm:w-14 sm:h-14 md:w-16 md:h-16' />
+              <span className='text-[9px] sm:text-[10px] font-bold text-brown mt-0.5 sm:mt-1 bg-[#ECD8A0] px-1.5 sm:px-2 py-0.5 rounded-full whitespace-nowrap'>
                 Super Juicy!
               </span>
             </div>
           </div>
 
-          {/* Cute Floating Sticker 2: Bottom-Left Spicy Chili */}
-          <div className='absolute -bottom-6 -left-2 md:-left-6 z-20 animate-wiggle-cute'>
-            <div className='bg-[#FFFCED] p-2.5 rounded-2xl shadow-lg border-2 border-[#ECD8A0] flex items-center gap-2 -rotate-6 hover:rotate-0 transition-transform'>
-              <CuteChili size={46} />
+          {/* Cute Floating Sticker 2: Bottom-Right Spicy Chili */}
+          <div className='absolute -bottom-4 right-1 sm:-bottom-5 sm:-right-2 md:-bottom-6 md:-right-4 z-20 animate-wiggle-cute'>
+            <div className='bg-[#FFFCED] p-1.5 sm:p-2.5 rounded-2xl shadow-lg border-2 border-[#ECD8A0] flex items-center gap-1.5 sm:gap-2 -rotate-3 hover:rotate-0 transition-transform'>
+              <CuteChili size={46} className='w-7 h-7 sm:w-10 sm:h-10 md:w-11 md:h-11' />
               <div className='flex flex-col pr-1'>
-                <span className='text-xs font-bold text-[#D32F2F]'>Spicy Dip!</span>
-                <span className='text-[10px] text-brown/80 font-medium'>Fiery Chutney</span>
+                <span className='text-[10px] sm:text-xs font-bold text-[#D32F2F] leading-tight'>Spicy Dip!</span>
+                <span className='text-[9px] sm:text-[10px] text-brown/80 font-medium leading-tight'>Red Chutney</span>
               </div>
             </div>
           </div>
@@ -113,7 +130,7 @@ const Home = () => {
       </div>
 
       {/* 2. CATERING PROMO CARD (Keeps original layout & styling) */}
-      <div className="w-full max-w-[1040px] min-h-[380px] md:h-[480px] mb-8 md:mb-16 bg-[#024535] relative overflow-hidden rounded-3xl shadow-xl border-2 border-[#ECD8A0]/30 transform hover:rotate-0 rotate-1 transition-all duration-300">
+      <div className="w-full max-w-[1040px] min-h-[380px] md:h-[480px] mb-8 md:mb-16 bg-[#024535] relative overflow-hidden rounded-3xl shadow-xl border-2 border-[#ECD8A0]/30 transform hover:rotate-0 rotate-0 sm:rotate-1 transition-all duration-300">
         {/* Background Image with overlay */}
         <div 
           className="absolute inset-0 bg-cover bg-center opacity-30 mix-blend-overlay"
@@ -124,27 +141,27 @@ const Home = () => {
           <div className='flex items-center gap-2 mb-4'>
             <BambooSteamer size={42} />
             <p className='text-[13px] md:text-[15px] font-bold bg-[#ECD8A0] px-4 py-1.5 rounded-full text-brown tracking-wide'>
-              CATERED MOMO EXPERIENCES
+              PARTY CATERING & LIVE STALLS
             </p>
           </div>
 
           <h2 className='text-[26px] sm:text-[34px] md:text-[48px] leading-[34px] sm:leading-[42px] md:leading-[56px] text-white font-medium mb-4'>
-            We roll,<span className='font-libre font-medium italic text-[#ECD8A0]'> you celebrate!</span>
+            We cook,<span className='font-libre font-medium italic text-[#ECD8A0]'> you enjoy!</span>
           </h2>
 
           <p className='text-[16px] md:text-[19px] leading-[26px] md:leading-[32px] text-white/90 max-w-[700px] mb-8'>
-            Bring the sizzle of live steaming bamboo stations and sizzling pan-fried kothey counters directly to your birthdays, corporate gatherings, and weekend parties!
+            Bring hot steamed momos and crispy fried momos straight to your birthday, office party, or family function anywhere in Mumbai, Thane, and Navi Mumbai!
           </p>
 
           <div className='flex flex-wrap items-center justify-center gap-4'>
             <Link to="/catering">
               <button className='button-variant bg-[#ECD8A0] text-brown font-bold hover:bg-[#F4E6B0] shadow-md'>
-                Explore Catering Packages
+                View Catering Packages
               </button>
             </Link>
             <Link to="/contact">
               <button className='button-variant bg-transparent border-2 border-[#ECD8A0] text-[#ECD8A0] hover:bg-[#174a37]'>
-                Inquire Date
+                Book a Date
               </button>
             </Link>
           </div>
@@ -155,13 +172,13 @@ const Home = () => {
       <div className='w-full max-w-[1100px] mb-8 md:mb-16 bg-[#FFFCED] border-2 border-[#ECD8A0] p-6 md:p-12 rounded-3xl shadow-sm'>
         <div className='text-center mb-10'>
           <span className='text-xs md:text-sm font-bold bg-[#ECD8A0] px-4 py-1 rounded-full text-brown uppercase tracking-wider'>
-            MOMO-GRAPHY • OUR ART
+            HOW WE MAKE THEM
           </span>
           <h2 className='text-[32px] md:text-[46px] font-semibold text-brown mt-3'>
-            What makes our momos <span className='font-libre italic text-[#024535]'>unforgettable?</span>
+            Why our momos taste <span className='font-libre italic text-[#024535]'>so good</span>
           </h2>
           <p className='text-brown/80 max-w-[600px] mx-auto mt-2 text-sm md:text-base'>
-            Every single dumpling is crafted with ancestral precision, balancing delicate wrappers with explosive savory juices.
+            We keep it simple — fresh dough, tasty filling, steamed hot, and served with spicy chutney.
           </p>
         </div>
 
@@ -171,9 +188,9 @@ const Home = () => {
             <div className='w-14 h-14 rounded-2xl bg-[#FFFCED] flex items-center justify-center mb-3 text-2xl border border-[#ECD8A0]'>
               🥟
             </div>
-            <h3 className='font-bold text-brown text-lg mb-1'>24 Perfect Pleats</h3>
+            <h3 className='font-bold text-brown text-lg mb-1'>Soft Hand-Folded</h3>
             <p className='text-xs text-brown/80 leading-relaxed'>
-              Paper-thin wheat wrapper folded by hand to seal in aromatic savory broth without tearing.
+              Thin, soft dough folded by hand so every momo stays juicy and never breaks.
             </p>
           </div>
 
@@ -182,9 +199,9 @@ const Home = () => {
             <div className='w-14 h-14 rounded-2xl bg-[#FFFCED] flex items-center justify-center mb-3 text-2xl border border-[#ECD8A0]'>
               🌿
             </div>
-            <h3 className='font-bold text-brown text-lg mb-1'>Himalayan Spices</h3>
+            <h3 className='font-bold text-brown text-lg mb-1'>Fresh Spices</h3>
             <p className='text-xs text-brown/80 leading-relaxed'>
-              Tossed with wild Timur pepper, roasted cumin, sweet red onions, and hand-grated ginger.
+              Mixed with fresh ginger, garlic, onions, cumin, and tasty home-style masala.
             </p>
           </div>
 
@@ -195,7 +212,7 @@ const Home = () => {
             </div>
             <h3 className='font-bold text-brown text-lg mb-1'>Bamboo Steamed</h3>
             <p className='text-xs text-brown/80 leading-relaxed'>
-              Steamed in authentic bamboo baskets to infuse woodsy herbal aromatics into every bite.
+              Steamed fresh in real bamboo baskets to keep every momo soft, hot, and tasty.
             </p>
           </div>
 
@@ -204,9 +221,9 @@ const Home = () => {
             <div className='w-14 h-14 rounded-2xl bg-[#FFFCED] flex items-center justify-center mb-3 text-2xl border border-[#ECD8A0]'>
               🌶️
             </div>
-            <h3 className='font-bold text-brown text-lg mb-1'>Fiery Chutneys</h3>
+            <h3 className='font-bold text-brown text-lg mb-1'>Spicy Chutneys</h3>
             <p className='text-xs text-brown/80 leading-relaxed'>
-              Served with roasted tomato-sesame achar and our famous blistering chili garlic dip.
+              Served with fresh tomato-sesame chutney and our famous spicy red garlic dip.
             </p>
           </div>
         </div>
@@ -220,19 +237,19 @@ const Home = () => {
             MOMO MAGIC MENU
           </p>
           <h2 className='text-[34px] md:text-[52px] leading-[40px] md:leading-[58px] font-[500] text-brown mb-4'>
-            Devour bliss,<br />
-            <span className='font-libre font-medium italic text-[32px] md:text-[48px] text-[#024535]'>guaranteed!</span>
+            Taste you'll love,<br />
+            <span className='font-libre font-medium italic text-[32px] md:text-[48px] text-[#024535]'>every time!</span>
           </h2>
           <p className='text-[16px] md:text-[18px] leading-[26px] text-brown/90 mb-6'>
-            From silky steamed classics to crunchy kurkure and rich jhol momo bowls — our menu promises pure euphoria in every bite.
+            From soft steamed momos to crunchy kurkure and warm jhol bowls — there's something tasty for everyone.
           </p>
           
           <div className='space-y-3 mb-6 hidden lg:block'>
             <div className='flex items-center gap-2 text-sm text-brown font-medium'>
-              <span className='text-[#D32F2F]'>🔥</span> Free chutney refills with every platter
+              <span className='text-[#D32F2F]'>🔥</span> Free extra chutney with every plate
             </div>
             <div className='flex items-center gap-2 text-sm text-brown font-medium'>
-              <span className='text-[#024535]'>🌱</span> 100% vegetarian & vegan options available
+              <span className='text-[#024535]'>🌱</span> Veg, Jain & non-veg options available
             </div>
           </div>
 
@@ -299,7 +316,7 @@ const Home = () => {
             Experience the <span className='font-libre font-medium italic text-[#ECD8A0]'>Momo Magic</span>
           </h2>
           <p className='text-sm md:text-base text-[#F4FFE3]/80 mt-3'>
-            We take pride in keeping traditional dumpling making alive while inventing bold, craveable modern flavors.
+            Fresh ingredients, tasty fillings, and friendly service — just the way Mumbai loves its momos.
           </p>
         </div>
 
@@ -310,10 +327,10 @@ const Home = () => {
               <CuteDumpling size={48} expression="happy" />
             </div>
             <h3 className='text-[22px] md:text-[26px] font-libre italic text-[#ECD8A0] mb-2'>
-              Hand-Folded Daily
+              Made Fresh Daily
             </h3>
             <p className='text-[14px] leading-[22px] text-[#F4FFE3]/90'>
-              Zero frozen shortcuts. Our dough is kneaded every morning and rolled paper-thin for the juiciest bite possible.
+              No frozen stock. We make our dough fresh every morning and fold every momo by hand.
             </p>
           </div>
 
@@ -323,10 +340,10 @@ const Home = () => {
               <CuteChili size={48} />
             </div>
             <h3 className='text-[22px] md:text-[26px] font-libre italic text-[#ECD8A0] mb-2'>
-              Legendary Chutneys
+              Tasty Chutneys
             </h3>
             <p className='text-[14px] leading-[22px] text-[#F4FFE3]/90'>
-              Stone-ground roasted tomato sesame achar, firecracker chili-garlic, and cooling herb yogurts made from scratch.
+              Freshly ground red chili chutney, roasted tomato sesame dip, and cool mint dahi — all made in our kitchen.
             </p>
           </div>
 
@@ -336,10 +353,10 @@ const Home = () => {
               <BambooSteamer size={54} />
             </div>
             <h3 className='text-[22px] md:text-[26px] font-libre italic text-[#ECD8A0] mb-2'>
-              Steamy Cute Ambiance
+              Cozy Bandra Vibe
             </h3>
             <p className='text-[14px] leading-[22px] text-[#F4FFE3]/90'>
-              A cozy, vibrant shop filled with the heavenly scent of steaming bamboo baskets and friendly smiles.
+              A warm, fun hangout spot with hot steaming momos and friendly smiles every day.
             </p>
           </div>
         </div>
@@ -347,11 +364,11 @@ const Home = () => {
 
       {/* 6. TESTIMONIAL SECTION */}
       <div className='w-full flex flex-col lg:flex-row items-center justify-between mb-8 md:mb-16 gap-8'>
-        <div className='w-full lg:w-[480px] h-[320px] md:h-[460px] relative rounded-3xl overflow-hidden shadow-xl border-2 border-[#ECD8A0] -rotate-1 md:-rotate-2'>
+        <div className='w-full lg:w-[480px] h-[300px] sm:h-[360px] md:h-[460px] relative rounded-3xl overflow-hidden shadow-xl border-2 border-[#ECD8A0] rotate-0 sm:-rotate-1 md:-rotate-2'>
           <img 
             src="https://images.unsplash.com/photo-1496116218417-1a781b1c416c?auto=format&fit=crop&w=800&q=80" 
             className='w-full h-full object-cover' 
-            alt="Customer enjoying pan-fried kothey momos" 
+            alt="Customer enjoying crispy kothey momos" 
           />
           <div className='absolute bottom-4 left-4 bg-white/90 backdrop-blur-sm p-3 rounded-2xl shadow flex items-center gap-2'>
             <CuteDumpling size={38} expression="eating" />
@@ -361,7 +378,7 @@ const Home = () => {
 
         <div className='w-full lg:w-[600px] font-inter text-center lg:text-left'>
           <span className='text-[13px] md:text-[15px] font-semibold bg-[#ECD8A0] w-fit px-4 py-1 rounded-full text-brown mb-4 inline-block'>
-            WHAT MOMO LOVERS ARE SAYING
+            CUSTOMER REVIEWS
           </span>
 
           <p className='text-[20px] md:text-[26px] font-libre italic leading-[30px] md:leading-[38px] text-brown mb-6'>

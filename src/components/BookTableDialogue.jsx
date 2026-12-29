@@ -35,7 +35,7 @@ const BookingDialog = ({ isOpen, onClose }) => {
               <CuteDumpling size={44} expression="happy" />
               <div>
                 <h2 className="text-2xl font-bold text-[#ECD8A0]">Book a Table</h2>
-                <p className="text-xs text-[#F4FFE2]">Reserve your dumpling feast at Momo Magic</p>
+                <p className="text-xs text-[#F4FFE2]">Save your table at Momo Magic</p>
               </div>
             </div>
             <button 
@@ -48,7 +48,7 @@ const BookingDialog = ({ isOpen, onClose }) => {
           </div>
           
           <div className="mt-3 inline-flex items-center gap-2 bg-[#174a37] px-3 py-1 rounded-full text-xs text-[#ECD8A0]">
-            <span>🥟 Free tasting chutney platter with table booking!</span>
+            <span>🥟 Free chutney tasting with every booking!</span>
           </div>
         </div>
         
@@ -60,7 +60,7 @@ const BookingDialog = ({ isOpen, onClose }) => {
             </div>
             <h3 className="text-2xl font-bold text-brown mt-4">Table Reserved! 🥟🎉</h3>
             <p className="text-sm text-brown/80 mt-2">
-              We've got your table ready and the bamboo steamers fired up. See you soon!
+              Your table is booked and hot momos will be ready. See you soon!
             </p>
           </div>
         ) : (
@@ -77,7 +77,7 @@ const BookingDialog = ({ isOpen, onClose }) => {
                   value={formData.name}
                   onChange={(e) => setFormData({...formData, name: e.target.value})}
                   className="w-full px-4 py-2 border border-[#ECD8A0] rounded-lg focus:outline-none focus:ring-2 focus:ring-[#004233] bg-[#FFFCED]"
-                  placeholder="e.g. Maya Chen"
+                  placeholder="e.g. Priya Patil"
                 />
               </div>
               
@@ -93,7 +93,7 @@ const BookingDialog = ({ isOpen, onClose }) => {
                     value={formData.email}
                     onChange={(e) => setFormData({...formData, email: e.target.value})}
                     className="w-full px-4 py-2 border border-[#ECD8A0] rounded-lg focus:outline-none focus:ring-2 focus:ring-[#004233] bg-[#FFFCED]"
-                    placeholder="maya@email.com"
+                    placeholder="priya@email.com"
                   />
                 </div>
                 
@@ -108,7 +108,7 @@ const BookingDialog = ({ isOpen, onClose }) => {
                     value={formData.phone}
                     onChange={(e) => setFormData({...formData, phone: e.target.value})}
                     className="w-full px-4 py-2 border border-[#ECD8A0] rounded-lg focus:outline-none focus:ring-2 focus:ring-[#004233] bg-[#FFFCED]"
-                    placeholder="+61 400 123 456"
+                    placeholder="+91 98200 12345"
                   />
                 </div>
               </div>
@@ -154,11 +154,11 @@ const BookingDialog = ({ isOpen, onClose }) => {
                     onChange={(e) => setFormData({...formData, guests: e.target.value})}
                     className="w-full px-4 py-2 border border-[#ECD8A0] rounded-lg focus:outline-none focus:ring-2 focus:ring-[#004233] bg-[#FFFCED]"
                   >
-                    <option value="1">1 Dumpling Lover</option>
+                    <option value="1">1 Person</option>
                     <option value="2">2 People</option>
                     <option value="3">3 People</option>
                     <option value="4">4 People</option>
-                    <option value="5">5+ (Party Platter)</option>
+                    <option value="5">5+ (Group)</option>
                   </select>
                 </div>
 
@@ -174,15 +174,15 @@ const BookingDialog = ({ isOpen, onClose }) => {
                   >
                     <option value="both">Veg & Non-Veg</option>
                     <option value="pure-veg">100% Veg & Jain</option>
-                    <option value="chicken-meat">Chicken / Meat</option>
-                    <option value="spicy-jhol">Fiery Jhol Fans 🔥</option>
+                    <option value="chicken-meat">Chicken</option>
+                    <option value="spicy-jhol">Extra Spicy Jhol 🔥</option>
                   </select>
                 </div>
               </div>
               
               <div>
                 <label className="block text-brown text-sm font-semibold mb-1" htmlFor="notes">
-                  Special Notes or Spice Tolerance
+                  Special Notes or Spice Level
                 </label>
                 <textarea
                   id="notes"
