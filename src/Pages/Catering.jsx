@@ -11,7 +11,7 @@ const Catering = () => {
       id: 'office',
       title: 'The Office Dumpling Feast',
       people: '15 - 30 Guests',
-      price: '$18',
+      price: '₹75',
       per: 'per person',
       features: [
         'Classic Steamed Veg & Juicy Chicken Momos (6 pcs/person)',
@@ -25,7 +25,7 @@ const Catering = () => {
       popular: true,
       title: 'The Street Food Fiesta',
       people: '30 - 80 Guests',
-      price: '$24',
+      price: '₹100',
       per: 'per person',
       features: [
         'Steamed, Crispy Kothey & Kurkure Crunchy Momos (8 pcs/person)',
@@ -38,7 +38,7 @@ const Catering = () => {
       id: 'banquet',
       title: 'Royal Himalayan Banquet',
       people: '80+ Guests',
-      price: '$30',
+      price: '₹125',
       per: 'per person',
       features: [
         'Unlimited Momos including Fiery Jhol & Afghani Creamy (10 pcs/person)',

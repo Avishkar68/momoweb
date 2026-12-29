@@ -11,7 +11,7 @@ const Menu = () => {
     {
       id: 's1',
       name: 'Classic Steamed Veg Momos',
-      price: '$12.90',
+      price: '₹40',
       pieces: '8 pcs',
       category: 'steamed',
       spice: 'Mild 🌿',
@@ -23,7 +23,7 @@ const Menu = () => {
     {
       id: 's2',
       name: 'Juicy Chicken Broth Momos',
-      price: '$14.90',
+      price: '₹55',
       pieces: '8 pcs',
       category: 'steamed',
       spice: 'Medium 🌶️',
@@ -35,7 +35,7 @@ const Menu = () => {
     {
       id: 's3',
       name: 'Spiced Paneer Tikka Momos',
-      price: '$13.90',
+      price: '₹50',
       pieces: '8 pcs',
       category: 'steamed',
       spice: 'Medium 🌶️',
@@ -47,7 +47,7 @@ const Menu = () => {
     {
       id: 's4',
       name: 'Wild Mushroom & Truffle Momos',
-      price: '$16.50',
+      price: '₹65',
       pieces: '8 pcs',
       category: 'steamed',
       spice: 'Mild 🌿',
@@ -62,7 +62,7 @@ const Menu = () => {
     {
       id: 'f1',
       name: 'Crispy Bottom Kothey Momos',
-      price: '$15.50',
+      price: '₹60',
       pieces: '8 pcs',
       category: 'crispy',
       spice: 'Medium 🌶️',
@@ -74,7 +74,7 @@ const Menu = () => {
     {
       id: 'f2',
       name: 'Super Crunchy Kurkure Momos',
-      price: '$15.90',
+      price: '₹60',
       pieces: '6 pcs',
       category: 'crispy',
       spice: 'Fiery 🌶️🔥',
@@ -86,7 +86,7 @@ const Menu = () => {
     {
       id: 'f3',
       name: 'Golden Fried Classic Wontons',
-      price: '$13.90',
+      price: '₹50',
       pieces: '8 pcs',
       category: 'crispy',
       spice: 'Mild 🌿',
@@ -98,7 +98,7 @@ const Menu = () => {
     {
       id: 'f4',
       name: 'Cheesy Corn Crispy Puffs',
-      price: '$14.90',
+      price: '₹55',
       pieces: '6 pcs',
       category: 'crispy',
       spice: 'Mild 🧀',
@@ -113,7 +113,7 @@ const Menu = () => {
     {
       id: 'g1',
       name: 'Fiery Kathmandu Jhol Momos',
-      price: '$16.90',
+      price: '₹65',
       pieces: '8 pcs',
       category: 'gravy',
       spice: 'Fiery Hot 🔥🔥',
@@ -125,7 +125,7 @@ const Menu = () => {
     {
       id: 'g2',
       name: 'Royal Afghani Creamy Momos',
-      price: '$16.50',
+      price: '₹65',
       pieces: '8 pcs',
       category: 'gravy',
       spice: 'Rich & Mild 🧀',
@@ -137,7 +137,7 @@ const Menu = () => {
     {
       id: 'g3',
       name: 'Wok-Tossed Schezwan Chili Momos',
-      price: '$15.90',
+      price: '₹60',
       pieces: '8 pcs',
       category: 'gravy',
       spice: 'Extra Hot 🔥🔥🔥',
@@ -149,7 +149,7 @@ const Menu = () => {
     {
       id: 'g4',
       name: 'Smoky Tandoori Char-Grilled Momos',
-      price: '$16.90',
+      price: '₹65',
       pieces: '8 pcs',
       category: 'gravy',
       spice: 'Spicy 🔥',
@@ -164,7 +164,7 @@ const Menu = () => {
     {
       id: 'd1',
       name: 'Molten Belgian Choco-Lava Momos',
-      price: '$11.90',
+      price: '₹45',
       pieces: '4 pcs',
       category: 'sweet',
       spice: 'Sweet 🍫',
@@ -473,7 +473,7 @@ const Menu = () => {
             </div>
             <div className='text-center md:text-right flex-shrink-0 mt-2 md:mt-0'>
               <span className='text-xl sm:text-2xl font-bold text-[#024535] block mb-2'>
-                $11.90 <span className='text-xs text-brown/70 font-normal'>/ 4 pcs</span>
+                ₹45 <span className='text-xs text-brown/70 font-normal'>/ 4 pcs</span>
               </span>
               <button className='button-variant bg-[#024535] text-[#ECD8A0] text-sm py-2 px-5'>
                 Add to Feast 🍫

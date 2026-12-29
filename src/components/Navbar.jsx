@@ -1,11 +1,9 @@
 import React, { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import BookingDialog from './BookTableDialogue';
 import { CuteDumpling, JuicyBadge } from './MomoStickers';
 
 const Navbar = () => {
     const [isMenuOpen, setIsMenuOpen] = useState(false);
-    const [isBookingOpen, setIsBookingOpen] = useState(false);
     const navigate = useNavigate();
 
     const toggleMenu = () => {
@@ -21,18 +19,8 @@ const Navbar = () => {
         closeMenu();
     };
 
-    const openBookingDialog = () => {
-        setIsBookingOpen(true);
-        closeMenu();
-    };
-
-    const closeBookingDialog = () => {
-        setIsBookingOpen(false);
-    };
-
     return (
-        <>
-            <div className='w-full h-[80px] md:h-[100px] bg-white flex justify-center items-center z-50 shadow-sm md:shadow-none border-b border-[#ECD8A0]/30'>
+        <div className='w-full h-[80px] md:h-[100px] bg-white flex justify-center items-center z-50 shadow-sm md:shadow-none border-b border-[#ECD8A0]/30'>
                 <div className='w-full px-4 md:w-[1200px] flex justify-between items-center'>
                     {/* Cute Momo Brand Logo */}
                     <div 
@@ -72,13 +60,14 @@ const Navbar = () => {
                     </div>
                     
                     <div className='hidden md:flex items-center gap-3'>
-                        <button 
+                        <Link
+                            to="/contact"
                             className='button-variant flex items-center gap-2'
-                            onClick={openBookingDialog}
+                            onClick={closeMenu}
                         >
-                            <span>Book a Table</span>
-                            <span className='text-sm'>🥟</span>
-                        </button>
+                            <span>Find Our Shop</span>
+                            <span className='text-sm'>📍</span>
+                        </Link>
                     </div>
                     
                     {/* Mobile Hamburger Menu */}
@@ -119,20 +108,17 @@ const Navbar = () => {
                         <Link to="/contact" className='text-brown text-[20px] font-medium hover:text-[#024535] cursor-pointer' onClick={closeMenu}>
                             Contact Us
                         </Link>
-                        <button 
+                        <Link
+                            to="/contact"
                             className='button-variant w-full max-w-[240px] mt-4 flex items-center justify-center gap-2'
-                            onClick={openBookingDialog}
+                            onClick={closeMenu}
                         >
-                            <span>Book a Table</span>
-                            <span>🥟</span>
-                        </button>
+                            <span>Find Our Shop</span>
+                            <span>📍</span>
+                        </Link>
                     </div>
                 )}
-            </div>
-
-            {/* Booking Dialog */}
-            <BookingDialog isOpen={isBookingOpen} onClose={closeBookingDialog} />
-        </>
+        </div>
     );
 };
 

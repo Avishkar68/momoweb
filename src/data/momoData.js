@@ -19,7 +19,7 @@ export const FEATURED_MOMOS = [
   {
     id: 'steamed-veg',
     name: 'Classic Steamed Veg Momos',
-    price: '$12.90',
+    price: '₹40',
     pieces: '8 pcs',
     badge: 'Bestseller',
     spiciness: 'Mild 🌿',
@@ -30,7 +30,7 @@ export const FEATURED_MOMOS = [
   {
     id: 'steamed-chicken',
     name: 'Juicy Chicken Himalayan Momos',
-    price: '$14.90',
+    price: '₹55',
     pieces: '8 pcs',
     badge: "Chef's Kiss",
     spiciness: 'Medium 🌶️',
@@ -41,7 +41,7 @@ export const FEATURED_MOMOS = [
   {
     id: 'kothey-pan-fried',
     name: 'Crispy Bottom Kothey Momos',
-    price: '$15.50',
+    price: '₹60',
     pieces: '8 pcs',
     badge: 'Crunchy Fav',
     spiciness: 'Medium 🌶️',
@@ -52,7 +52,7 @@ export const FEATURED_MOMOS = [
   {
     id: 'jhol-momos',
     name: 'Fiery Kathmandu Jhol Momos',
-    price: '$16.90',
+    price: '₹65',
     pieces: '8 pcs',
     badge: 'Authentic Specialty',
     spiciness: 'Fiery Spicy 🔥🔥',
@@ -63,7 +63,7 @@ export const FEATURED_MOMOS = [
   {
     id: 'kurkure-crunch',
     name: 'Super Crunchy Kurkure Momos',
-    price: '$15.90',
+    price: '₹60',
     pieces: '6 pcs',
     badge: 'Street Style Icon',
     spiciness: 'Hot 🌶️🔥',
@@ -74,7 +74,7 @@ export const FEATURED_MOMOS = [
   {
     id: 'afghani-malai',
     name: 'Royal Afghani Creamy Momos',
-    price: '$16.50',
+    price: '₹65',
     pieces: '8 pcs',
     badge: 'Rich & Creamy',
     spiciness: 'Mild & Rich 🧀',
@@ -85,7 +85,7 @@ export const FEATURED_MOMOS = [
   {
     id: 'chili-garlic-tossed',
     name: 'Schezwan Chili Garlic Momos',
-    price: '$15.90',
+    price: '₹60',
     pieces: '8 pcs',
     badge: 'Sizzling Sensation',
     spiciness: 'Extra Hot 🔥🔥🔥',
@@ -96,7 +96,7 @@ export const FEATURED_MOMOS = [
   {
     id: 'choco-lava',
     name: 'Molten Choco-Lava Momos',
-    price: '$11.90',
+    price: '₹45',
     pieces: '4 pcs',
     badge: 'Sweet Tooth',
     spiciness: 'Sweet Dessert 🍫',
@@ -109,22 +109,22 @@ export const FEATURED_MOMOS = [
 export const BEVERAGES = [
   {
     name: 'Himalayan Spiced Lemon Iced Tea',
-    price: '$5.50',
+    price: '₹25',
     description: 'Brewed Darjeeling black tea infused with fresh mint, lemon zest, and wild mountain spices.'
   },
   {
     name: 'Mango Cardamom Lassi',
-    price: '$6.50',
+    price: '₹35',
     description: 'Thick and creamy yogurt blended with sweet Alphonso mango pulp and fragrant green cardamom.'
   },
   {
     name: 'Sparkling Guava Chili Fizz',
-    price: '$5.90',
+    price: '₹30',
     description: 'Pink guava nectar with sparkling soda, pink Himalayan salt rim, and a whisper of chili kick.'
   },
   {
     name: 'Artisanal Masala Chai',
-    price: '$4.90',
+    price: '₹20',
     description: 'Slow-simmered whole milk tea with ginger, cardamom, cinnamon, and whole spices.'
   }
 ];
